@@ -1,0 +1,2692 @@
+LANGUAGE,Ukrainian
+
+COMMENT,Дата й час
+STR_SUNDAY,Неділя
+STR_MONDAY,Понеділок
+STR_TUESDAY,Вівторок
+STR_WEDNESDAY,Середа
+STR_THURSDAY,Четвер
+STR_FRIDAY,П'ятниця
+STR_SATURDAY,Субота
+
+STR_JANUARY,Січня
+STR_FEBRUARY,Лютого
+STR_MARCH,Березня
+STR_APRIL,Квітня
+STR_MAY,Травня
+STR_JUNE,Червня,
+STR_JULY,Липня,
+STR_AUGUST,Серпня,
+STR_SEPTEMBER,Вересня,
+STR_OCTOBER,Жовтня,
+STR_NOVEMBER,Листопада,
+STR_DECEMBER,Грудня,
+
+STR_DATE_FORMAT,"%a, %d %b"
+STR_DATE_FORMAT_SHORT,%b %d,
+STR_TIME_FORMAT,% 2d:%02d,
+STR_MAP_INFO_OLD, Датування: % 2d:%02d,
+
+STR_RESOLUTION_FORMAT,%d x %d x %d,
+STR_REFRESH_RATE_FORMAT,%d Гц,
+STR_WINDOWED,У вікні,
+
+COMMENT,Сторони
+STR_WEST,НАТО
+STR_EAST,СРСР
+STR_GUERRILA,Опір
+STR_CIVILIAN,Цивільні
+STR_LOGIC,На розсуд гри
+STR_EMPTY,Ні
+STR_NOBODY,Ніхто
+
+COMMENT,Звання
+STR_PRIVATE,Рядовий
+STR_CORPORAL,Капрал
+STR_SERGEANT,Сержант
+STR_LIEUTNANT,Лейтенант
+STR_CAPTAIN,Капітан
+STR_MAJOR,Майор
+STR_COLONEL,Полковник
+STR_GENERAL,Генерал
+
+STR_SHORT_PRIVATE,Ряд
+STR_SHORT_CORPORAL,Кпр
+STR_SHORT_SERGEANT,Срж
+STR_SHORT_LIEUTNANT,Лтн
+STR_SHORT_CAPTAIN,Кап
+STR_SHORT_MAJOR,Мйр
+STR_SHORT_COLONEL,Пол
+STR_SHORT_GENERAL,Ген
+
+COMMENT,Бойові режими та шикування
+STR_IGNORE,Не стріляти
+STR_BYPASS,Припинити вогонь
+STR_WHITE,Стримувати вогонь
+STR_CONTACT,Вогневий контакт
+STR_ENGAGE,Атакувати
+STR_OPEN_FIRE,Вогонь
+STR_HOLD_FIRE,Припинити вогонь
+STR_STEALTH,Бути обережним
+STR_COMBAT,Загроза
+STR_AWARE,Бути напоготові
+STR_SAFE,Усе спокійно
+STR_COMBAT_MODE,Бойовий режим
+STR_POS_UP,Встати
+STR_POS_DOWN,Лягти
+STR_POS_AUTO,Не висовуватися
+
+STR_COLUMN,Колона
+STR_STAGGERED,Шахова колона
+STR_WEDGE,Клин
+STR_ECHL,Лівий уступ
+STR_ECHR,Правий уступ
+STR_VEE,Зворотний клин
+STR_LINE,Ланцюг
+STR_DISENGAGE,Вийти з бою
+STR_ENGAGE_AT_WILL,Атакувати на власний розсуд
+STR_ENGAGE_NOW,Атакувати
+
+COMMENT,Команди
+STR_STATE_NOCOMMAND,Ні
+STR_STATE_WAIT,Очікує
+STR_STATE_ATTACK,Атакує
+STR_STATE_HIDE,Укривається
+STR_STATE_MOVE,У дорозі
+STR_STATE_HEAL,Лікується
+STR_STATE_REPAIR,Ремонтується
+STR_STATE_REFUEL,Заправлення
+STR_STATE_REARM,Заряджає
+STR_STATE_SUPPORT,Підтримка
+STR_STATE_JOIN,Прямує
+STR_STATE_GETIN,Посадка
+STR_STATE_FIRE,Стріляє
+STR_STATE_GETOUT,Висадка
+STR_STATE_STOP,Стоїть
+STR_STATE_EXPECT,Чекає
+STR_STATE_ACTION,Діє
+
+
+COMMENT,Наказ
+
+STR_NOCOMMAND,Ні
+STR_WAIT,Чекати
+STR_ATTACK,Атакувати
+STR_HIDE,Знайти укриття
+STR_MOVE,Рух
+STR_HEAL,Лікуватися
+STR_REPAIR,Ремонтуватися
+STR_REFUEL,Заправитися
+STR_REARM,Перезарядитися
+STR_SUPPORT,Підтримати
+STR_JOIN,Слідувати
+STR_GETIN,Сісти в...
+STR_FIRE,Відкрити вогонь
+STR_GETOUT,Висадитися
+STR_STOP,Зупинитися
+STR_EXPECT,Чекати на мене
+STR_ACTION,Дія
+
+STR_WATCH,Наказ
+STR_WATCH_AROUND,Оглянутися навколо
+STR_WATCH_AUTO,Немає цілі
+STR_ADVANCE,У бій
+STR_STAY_BACK,Триматися позаду
+STR_FLANK_LEFT,Лівий фланг
+STR_FLANK_RIGHT,Правий фланг
+STR_NEXT_WAYPOINT,Наст. точка маршруту
+
+STR_AWAY,Далеко
+STR_FOLLOW_ME,Назад у стрій
+STR_CEASE_FIRE,Припинити вогонь
+
+STR_LEADER,КОМАНДИР
+
+STR_RADIO_CUSTOM,Вибірково
+
+STR_RADIO,Радіостанція
+STR_RADIO_ALPHA,Альфа
+STR_RADIO_BRAVO,Браво
+STR_RADIO_CHARLIE,Чарлі
+STR_RADIO_DELTA,Дельта
+STR_RADIO_ECHO,Ехо
+STR_RADIO_FOXTROT,Фокстрот
+STR_RADIO_GOLF,Гольф
+STR_RADIO_HOTEL,Хотел
+
+COMMENT,Ігровий інтерфейс
+STR_UI_HBAR,Здоров'я
+STR_UI_ABAR,Броня
+STR_UI_FBAR,Пальне
+STR_UI_EBAR,Рейтинг
+
+STR_UI_CARGO_INF,У кузові %d
+STR_UI_CARGO_FUEL,Пальне %.0f
+STR_UI_CARGO_REPAIR,Ремонт %.0f
+STR_UI_CARGO_AMMO,Боєприпаси %.0f
+STR_UI_SPEED,Швидк.: %.0f
+STR_UI_ALT,Висота: %.0f
+
+COMMENT,Статистика мережевої гри
+STR_MPTABLE_NAME,Гравець
+STR_MPTABLE_INFANTRY,Піхота
+STR_MPTABLE_SOFT,Мотопіх.
+STR_MPTABLE_ARMORED,Танки
+STR_MPTABLE_AIR,Авіація
+STR_MPTABLE_PLAYERS,Гравці
+STR_MPTABLE_TOTAL,Усього
+STR_MPTABLE_KILLED,Смертей
+
+COMMENT,Дії
+STR_NO_ACTION,Немає доступних дій
+STR_ACTION_GETIN_COMMANDER,Зайняти %s - місце командира
+STR_ACTION_GETIN_DRIVER,Зайняти %s - місце водія
+STR_ACTION_GETIN_PILOT,Зайняти %s - місце пілота
+STR_ACTION_GETIN_GUNNER,Зайняти %s - місце стрільця
+STR_ACTION_GETIN_CARGO,Зайняти %s - місце пасажира
+STR_ACTION_HEAL,Перев'язка (%s)
+STR_ACTION_REPAIR,Ремонт (%s)
+STR_ACTION_REFUEL,Заправлення (%s)
+STR_ACTION_REARM,Перезарядження (%s)
+STR_ACTION_GETOUT,Вийти
+STR_ACTION_LIGHTON,Фари увімк.
+STR_ACTION_LIGHTOFF,Фари вимк.
+STR_ACTION_ENGINEON,Завести двигун
+STR_ACTION_ENGINEOFF,Заглушити двигун
+STR_ACTION_WEAPON,%s
+STR_ACTION_MAGAZINE,Зарядити %s
+STR_ACTION_TAKEWEAPON,Взяти %s
+STR_ACTION_DROPTAKEWEAPON,Взяти %s (кинути %s)
+STR_ACTION_TAKEMAGAZINE,Взяти %s
+STR_ACTION_DROPTAKEMAGAZINE,Взяти %s (кинути %s)
+STR_ACTION_TAKEFLAG,Взяти прапор
+STR_ACTION_RETURNFLAG,Повернути прапор
+STR_ACTION_TURNIN,Бойовий режим
+STR_ACTION_TURNOUT,Похідний режим
+STR_ACTION_WEAPONINHAND,%s у руки
+STR_ACTION_WEAPONONBACK,%s за спину
+STR_ACTION_SITDOWN,Сісти
+STR_ACTION_EJECT,Покинути машину
+STR_ACTION_LAND,Увімк. автопосадку
+STR_ACTION_CANCEL_LAND,Вимк. автопосадку
+STR_ACTION_TO_DRIVER,На місце водія
+STR_ACTION_TO_PILOT,На місце пілота
+STR_ACTION_TO_GUNNER,На місце стрільця
+STR_ACTION_TO_COMMANDER,На місце командира
+STR_ACTION_TO_CARGO,На заднє сидіння
+STR_ACTION_HIDE_BODY,Приховати тіло
+STR_ACTION_TOUCH_OFF,Підірвати %d бомбу(и)
+STR_ACTION_START_TIMER,Встановити таймер на (%.0f секунд)
+STR_ACTION_SET_TIMER,Встановити таймер +%.0f сек. (залишилося %.)
+STR_ACTION_DEACTIVATE,Знешкодити бомбу
+
+STR_ACTION_TAKEOFF_GOGGLES,Зняти ПНБ
+STR_ACTION_TAKEON_GOGGLES,Надіти ПНБ
+STR_ACTION_MANUAL_FIRE,Ручний режим вогню
+STR_ACTION_MANUAL_FIRE_CANCEL,Припинити ручний вогонь
+STR_ACTION_HOVER,Увімк. автозависання
+STR_ACTION_HOVER_CANCEL,Вимк. автозависання
+STR_ACTION_STROKEFIST,Вдарити кулаком
+STR_ACTION_STROKEGUN,Вдарити зброєю
+
+STR_ACTION_LADDERUP,Піднятися вгору
+STR_ACTION_LADDERDOWN,Спуститися вниз
+STR_ACTION_LADDERON,Взятися за драбину
+STR_ACTION_LADDEROFF,Відпустити драбину
+
+STR_ACTION_FIRE_INFLAME,Запалити вогонь
+STR_ACTION_FIRE_PUT_DOWN,Загасити вогонь
+STR_ACTION_GEAR_UP,Прибрати шасі
+STR_ACTION_GEAR_DOWN,Випустити шасі
+STR_ACTION_FLAPS_UP,Підняти закрилки
+STR_ACTION_FLAPS_DOWN,Опустити закрилки
+
+STR_USRACT_MOVE_FORWARD,Уперед
+STR_USRACT_MOVE_BACK,Назад
+STR_USRACT_TURN_LEFT,Ліворуч
+STR_USRACT_TURN_RIGHT,Праворуч
+STR_USRACT_MOVE_UP,Піднятися
+STR_USRACT_MOVE_DOWN,Опуститися
+STR_USRACT_FAST_FORWARD,Швидко вперед
+STR_USRACT_SLOW_FORWARD,Повільно вперед
+STR_USRACT_MOVE_LEFT,Поворот ліворуч
+STR_USRACT_MOVE_RIGHT,Поворот праворуч
+STR_USRACT_TOGGLE_WEAPONS,Змінити зброю
+STR_USRACT_FIRE,Вогонь
+STR_USRACT_RELOAD_MAGAZINE,Перезарядити
+STR_USRACT_LOCK_TARGETS,Захопити цілі
+STR_USRACT_LOCK_TARGET,Захопити ціль
+STR_USRACT_REVEAL_TARGET,Показати ціль
+STR_USRACT_PREV_ACTION,Попередня дія
+STR_USRACT_NEXT_ACTION,Наступна дія
+STR_USRACT_ACTION,Виконати
+STR_USRACT_HEADLIGHTS,Фари увімк./вимк.
+STR_USRACT_NIGHT_VISION,Нічне бачення
+STR_USRACT_BINOCULAR,Бінокль
+STR_USRACT_COMPASS,Компас
+STR_USRACT_WATCH,Годинник
+STR_USRACT_MAP,Карта
+STR_USRACT_HELP,Остання підказка
+STR_USRACT_TIME_INC,Прискорити час
+STR_USRACT_TIME_DEC,Сповільнити час
+STR_USRACT_OPTICS,Приціл
+STR_USRACT_PERSON_VIEW,Вид від 1-ї / 3-ї особи
+STR_USRACT_TACTICAL_VIEW,Тактичний екран
+STR_USRACT_ZOOM_IN,Наблизити
+STR_USRACT_ZOOM_OUT,Віддалити
+STR_USRACT_LOOK_ARROUND,Оглянутися навколо
+STR_USRACT_LOOK_ARROUND_TOGGLE,Вільний огляд
+STR_USRACT_LOOK_LEFT_DOWN,Подивитися ліворуч униз
+STR_USRACT_LOOK_DOWN,Подивитися вниз
+STR_USRACT_LOOK_RIGHT_DOWN,Подивитися праворуч униз
+STR_USRACT_LOOK_LEFT,Подивитися ліворуч
+STR_USRACT_LOOK_CENTER,Відцентрувати огляд
+STR_USRACT_LOOK_RIGHT,Подивитися праворуч
+STR_USRACT_LOOK_LEFT_UP,Подивитися ліворуч угору
+STR_USRACT_LOOK_UP,Подивитися вгору
+STR_USRACT_LOOK_RIGHT_UP,Подивитися праворуч угору
+STR_USRACT_PREV_CHANNEL,Попередній канал
+STR_USRACT_NEXT_CHANNEL,Наступний канал
+STR_USRACT_CHAT,Чат
+STR_USRACT_VOICE_OVER_NET,Голосовий зв'язок мережею
+STR_USRACT_NETWORK_STATS,Статистика мережевої гри
+STR_USRACT_NETWORK_PLAYERS,Список гравців
+STR_USRACT_SELECT_ALL,Вибрати всі загони
+STR_USRACT_TURBO,Прискорення
+
+STR_DIFF_ARMOR,Посилена броня
+STR_DIFF_FRIENDLY_TAG,Позначення своїх
+STR_DIFF_ENEMY_TAG,Позначення ворогів
+STR_DIFF_HUD,Нашоломний індикатор цілей
+STR_DIFF_AUTO_SPOT,Автодоповідь
+STR_DIFF_MAP,Розширені відомості на карті
+STR_DIFF_WEAPON_CURSOR,Приціл зброї
+STR_DIFF_AUTO_GUIDE_AT,Самонаведення ПТ ракет
+STR_DIFF_CLOCK_INDICATOR,Індикатор часу
+
+
+COMMENT,Формат валюти
+STR_CURRENCY_NONE,НІЧОГО
+STR_CURRENCY_LOT,БЕЗ ОБМЕЖЕНЬ
+STR_CURRENCY_BLANK,.
+STR_CURRENCY_FORMAT,$%s
+
+COMMENT,Типові значення для дисплея
+STR_NEW_GAME,*** Нова гра ***
+STR_PLAY_WEST,Грати за НАТО
+STR_PLAY_EAST,Грати за СРСР
+STR_PLAY_GUERRILA,Грати за Опір
+STR_ARCUNIT_TITLE2,Розмістити юніт
+STR_ARCUNIT_TITLE4,Редагувати юніт
+STR_ARCWP_TITLE1,Розмістити точку маршруту
+STR_ARCWP_TITLE2,Редагувати точку маршруту
+STR_ARCSENS_TITLE1,Розмістити тригер
+STR_ARCSENS_TITLE2,Редагувати тригер
+STR_ARCMARK_TITLE1,Створити позначку
+STR_ARCMARK_TITLE2,Редагувати позначку
+STR_ARCMARK_TYPE1,Значок:
+STR_ARCMARK_TYPE2,Тло:
+STR_MAIN_PLAYER,Гравець: %s
+STR_MAIN_RANK,%s Ян Гастовський
+STR_MAIN_MISSION,Місія: %s
+STR_NONPLAYABLE,Недоступно
+STR_PLAYER,Гравець
+STR_PLAYER_COMMANDER,Гравець-командир
+STR_PLAYER_DRIVER,Гравець-водій
+STR_PLAYER_PILOT,Гравець-пілот
+STR_PLAYER_GUNNER,Гравець-стрілець,
+STR_PLAYABLE,Доступний,
+STR_PLAYABLE_C,Доступний як командир,
+STR_PLAYABLE_D,Доступний як водій,
+STR_PLAYABLE_P,Доступний як пілот,
+STR_PLAYABLE_G,Доступний як стрілець,
+STR_PLAYABLE_CD,"Доступний як командир, стрілець", 
+STR_PLAYABLE_CP,"Доступний як командир, пілот",
+STR_PLAYABLE_CG,"Доступний як командир, стрілець",
+STR_PLAYABLE_DG,"Доступний як водій, стрілець",
+STR_PLAYABLE_PG,"Доступний як пілот, стрілець",
+STR_PLAYABLE_CDG,"Доступний як командир, водій, стрілець",
+STR_PLAYABLE_CPG,"Доступний як командир, пілот, стрілець",
+STR_STAT_MISSION,Статистика місії:,
+STR_STAT_TOTAL,Загальна статистика:,
+STR_STAT_YOU,ВАС УБИТО %d РАЗ(ІВ).,
+STR_STAT_GRP,ВТРАТИ ВАШОГО ЗАГОНУ: %d
+STR_TEMPL_MERGE,Зібрати місію
+STR_SOUND_NONE,Без звуку
+STR_MUSIC_NONE,Без музики
+STR_MUSIC_SILENCE,Тиша
+STR_NO_CHANGE,Без змін
+STR_CAMPAIGN_NEW,Нова кампанія
+STR_CAMPAIGN_MIS_TITLE,%s - %s - Статистика місії
+STR_SURE,Ви впевнені?
+STR_HOUSE_POSITION,Розташування #%d
+STR_SENSOR,ТРИГЕР
+STR_RADIO_UNASSIGNED,
+STR_CAMPAIGN_START,Почати кампанію
+STR_CAMPAIGN_RETRY,Заново
+STR_CAMPAIGN_CONTINUE,Далі
+STR_MULTI_LAN,LAN
+STR_MULTI_REMOTE,Віддалений
+STR_SESSION_NAME_FORMAT,%s на  %s
+STR_PLAYER_AI,КОМП
+STR_PLAYER_NONE,НІХТО
+STR_POSITION_COMMANDER, командир
+STR_POSITION_DRIVER, водій
+STR_POSITION_PILOT, пілот
+STR_POSITION_GUNNER, стрілець
+STR_POSITION_LEADER, - командир загону
+STR_DIFF_CADET,Рівень: Кадет
+STR_DIFF_VETERAN,Рівень: Ветеран
+STR_EXPORT_NONE,Користувацька місія
+STR_EXPORT_SINGLE,Експорт в одиночну місію
+STR_EXPORT_MULTI,Експорт у мережеву місію
+STR_EXPORT_MAIL,Надіслати електронною поштою
+STR_VERSION_INFO,Версія: %s
+STR_EDITOR_EASY,Легкий
+STR_EDITOR_ADVANCED,Повний
+STR_EMPTY_SLOT,Ні
+STR_NOT_ASSIGNED,<Не призначено>
+STR_MPROLE_TITLE_WEST,Налаштування НАТО
+STR_MPROLE_TITLE_EAST,Налаштування СРСР
+STR_MPROLE_TITLE_RESIST,Налаштування Опору
+STR_MPROLE_TITLE_CIVIL,Налаштування цивільних
+STR_MPROLE_POOL_WEST,Резерв НАТО:
+STR_MPROLE_POOL_EAST,Резерв СРСР:
+STR_MPROLE_POOL_RESIST,Резерв Опору:
+STR_MPROLE_POOL_CIVIL,Резерв цивільних:
+STR_MPROLE_ENABLE,Увімк.
+STR_MPROLE_DISABLE,Вимк.
+STR_NEWUSER_TITLE1,Новий гравець
+STR_NEWUSER_TITLE2,Редагувати
+STR_CONFIG_YNORMAL,Звичайна вісь Y
+STR_CONFIG_YREVERSED,Інверсія осі Y
+STR_CONFIG_JOYSTICK_DISABLED,Джойстик вимкнено
+STR_CONFIG_JOYSTICK_ENABLED,Джойстик увімкнено
+STR_OPT_SUBTITLES_DISABLED,Субтитри вимк.
+STR_OPT_SUBTITLES_ENABLED,Субтитри увімк.
+STR_OPT_RADIO_DISABLED,Субтитри радіо вимк.
+STR_OPT_RADIO_ENABLED,Субтитри радіо увімк.
+STR_SINGLE_PLAY,Почати
+STR_SINGLE_RESUME,Збереження (%d/%d/%d %d:%02d)
+STR_SINGLE_RESTART,Спочатку
+STR_CAMPAIGN_BEGIN,Початок
+STR_CAMPAIGN_RESTART,Спочатку
+STR_CAMPAIGN_RESUME,У гру
+STR_CAMPAIGN_LB_CONTINUE, - збереження (%d/%d/%d %d:%02d)
+STR_VEHICLE_UNLOCKED,Не заблоковано
+STR_VEHICLE_DEFAULT,За замовчуванням
+STR_VEHICLE_LOCKED,Заблоковано
+STR_ENABLED,Увімк.
+STR_DISABLED,Вимк.
+STR_LEFT_BUTTON,Лів.
+STR_RIGHT_BUTTON,Прав.
+STR_SINGLE_VOICE,Один
+STR_ALL_VOICES,Усі
+STR_NO_PASSWORD,Без пароля
+STR_PASSWORD,Пароль: %s
+STR_PLAYER_ID,Номер гравця: %s
+
+STR_CHANNEL_GLOBAL,Загальний канал
+STR_CHANNEL_SIDE,Канал сторони
+STR_CHANNEL_GROUP,Канал загону
+STR_CHANNEL_VEHICLE,Канал машин
+STR_CHANNEL_DIRECT,Прямий діалог
+
+STR_COMMANDER, Командир
+STR_DRIVER, Водій
+STR_PILOT, Пілот
+STR_GUNNER, Стрілець
+
+STR_MAP_NOTES,Щоденник
+STR_MAP_PLAN,План
+STR_MAP_GEAR,Спорядження
+STR_MAP_GROUP,Загін
+STR_MAP_DNOTES,Щоденник
+STR_MAP_DLOG,Підсумок
+
+STR_MISSION_COMPLETED,Місію завершено
+STR_MISSION_INCOMPLETED,Місію не завершено
+STR_MISSION_FAILED,Місію провалено,
+STR_MISSION_KILLED,Ви загинули,
+STR_UI_PRESSEND,Натисніть END для виходу з місії.,
+STR_UI_PRESSENDRETRY,Натисніть END щоб переграти місію., 
+STR_LIVES_1,Ваша остання спроба!,
+STR_LIVES_3,У вас залишилося спроб: %d!,
+STR_LIVES_MORE,Ще %d спроби.,
+
+STR_MIS_STATE_INTERRUPTED,Перервано,
+STR_MIS_STATE_COMPLETED,Завершено,
+STR_MIS_STATE_FAILED,Провалено,
+STR_MIS_STATE_ERROR,Помилка,
+
+STR_OBJECTIVE_DONE,Завдання виконано,
+STR_OBJECTIVE_UPDATED,План місії оновлено,
+
+STR_MSG_SELECT_GAME,Тут потрібно вибрати гру!,
+STR_MSG_NAME_EMPTY,Гра повинна мати назву!,
+STR_MSG_PLAYERNAME_EMPTY,Потрібно вказати ім'я гравця!,
+STR_MSG_PLAYER_EXIST,Такий гравець уже існує!,
+STR_MSG_NETWORK_FAIL,Мережу не знайдено!,
+STR_MSG_NO_PLAYER,Гравця не вибрано!,
+STR_MSG_NO_PLAYERS,Потрібно щонайменше двох гравців!,
+STR_MSG_ONE_SIDE,Режим спільної гри не підтримується!,
+STR_MSG_LOT_UNITS,Підтримується не більше %d бійців у кожному загоні!,
+STR_MSG_LOT_GROUPS,Підтримується не більше %d загонів на кожній стороні!,
+STR_MSG_NO_VEH_SELECT,Потрібно вибрати машину!,
+STR_MSG_MARKER_EMPTY,Назва позначки не може бути порожньою!,
+STR_MSG_MARKER_EXIST,Позначка з такою назвою вже існує!,
+STR_MSG_SELECT_MISSION,"Виберіть кампанію, битву або місію!", 
+STR_MSG_VEH_NAME,Ім'я цієї змінної вже використовується!,
+STR_MSG_VEH_TEXT_USED,Таке ім'я вже використовується!,
+STR_MSG_LOAD_TEMPL_FAIL,Помилка завантаження місії!
+STR_MSG_SAVE_TEMPL_FAIL,Помилка збереження місії!
+STR_MSG_TEMPL_READONLY,Увага: цей файл має атрибут Лише читання!
+STR_MSG_TEMPL_ACCESSDENIED,Доступ заборонено! Файл з атрибутом Лише читання?
+STR_MSG_MP_ASSIGN_PLAYERS,Гравців не призначено!
+STR_MSG_MP_BAD_ADDRESS,Неправильна IP-адреса!
+STR_MSG_MP_W_ASSIGN,Командира НАТО не призначено!
+STR_MSG_MP_E_ASSIGN,Командира СРСР не призначено!
+STR_MSG_MP_R_ASSIGN,Командира Опору не призначено!
+STR_MSG_MP_C_ASSIGN,Командира цивільних не призначено!
+STR_MSG_MP_SERVER_ASSIGN,Ви повинні бути командиром однієї зі сторін!
+STR_MSG_MP_PASSWORD,Потрібен пароль.
+STR_MSG_MP_VERSION,Неправильна версія гри. Сервер перервав з'єднання.
+STR_MSG_MP_CONNECT_ERROR,Помилка з'єднання.
+
+COMMENT,Досвід
+STR_EXP_MISSION_COMPLETED,МІСІЮ ЗАВЕРШЕНО. ДОСВІД ЗБІЛЬШИВСЯ.
+STR_EXP_MISSION_FAILED,МІСІЮ ПРОВАЛЕНО. ДОСВІД ЗМЕНШИВСЯ.
+STR_EXP_COMMAND_COMPLETED,НАКАЗ ВИКОНАНО. ДОСВІД ЗБІЛЬШИВСЯ.
+STR_EXP_COMMAND_FAILED,НАКАЗ НЕ ВИКОНАНО. ДОСВІД ЗМЕНШИВСЯ.
+
+STR_EXP_ENEMY_DESTROYED,ЗНИЩЕНО ВОРОГІВ: %s. ДОСВІД ЗБІЛЬШИВСЯ.
+STR_EXP_FRIENDLY_DESTROYED,ЗНИЩЕНО СВОЇХ: %s. ДОСВІД ЗМЕНШИВСЯ.
+STR_EXP_NEUTRAL_DESTROYED,ЗНИЩЕНО НЕЙТРАЛЬНИХ: %s. ДОСВІД ЗМЕНШИВСЯ.
+STR_EXP_UNKNOWN_DESTROYED,ЗНИЩЕНО НЕВИЗНАЧЕНИХ: %s. ДОСВІД ЗМЕНШИВСЯ.
+
+STR_EXP_UNIT_LOST,ВТРАТИ: %s. ДОСВІД ЗМЕНШИВСЯ.
+STR_EXP_FOLLOW_ME,ВИ ПОВИННІ СЛІДУВАТИ ЗА СВОЇМ КОМАНДИРОМ. ДОСВІД ЗМЕНШИВСЯ.
+
+STR_STAT_KILL_CIVIL,Цивільних убито: %s (%s)
+STR_STAT_KILL_ENEMY_SOLDIER,Ворогів убито: %s (%s)
+STR_STAT_KILL_FRIENDLY_SOLDIER,Своїх убито: %s (%s)
+STR_STAT_KILL_CIVILIAN_UNIT,Цивільних убито: %s (%s - %s)
+STR_STAT_KILL_ENEMY_UNIT,Ворогів убито: %s (%s - %s)
+STR_STAT_KILL_FRIENDLY_UNIT,Своїх убито: %s (%s - %s)
+STR_STAT_UNIT_LOST,%s %s %s убитий (%s)
+
+STR_KILLED_BY,%s (%s %d) був убитий %s
+STR_KILLED,%s (%s %d) був убитий
+
+COMMENT,Точки маршруту
+STR_AC_MOVE,Місце призначення
+STR_AC_DESTROY,Знищити
+STR_AC_GETIN,Посадка
+STR_AC_SEEKANDDESTROY,Знайти й знищити
+STR_AC_JOIN,Приєднатися
+STR_AC_LEADER,Очолити
+STR_AC_GETOUT,Місце висадки
+STR_AC_CYCLE,Цикл
+STR_AC_LOAD,Завантажити
+STR_AC_UNLOAD,Вивантажити
+STR_AC_TRANSPORTUNLOAD,Розвантажити машину
+STR_AC_HOLD,Утримати
+STR_AC_SENTRY,Варта
+STR_AC_GUARD,Охорона
+STR_AC_TALK,Поговорити
+STR_AC_SCRIPTED,Скрипт
+STR_AC_SUPPORT,Підтримати
+STR_AC_AND,І
+STR_AC_OR,АБО
+
+STR_SYNC_WAITING,МІСЦЕ ЗБОРУ
+
+STR_SPECIAL_NONE,Ні
+STR_SPECIAL_CARGO,У кузові
+STR_SPECIAL_FLYING,У повітрі
+STR_SPECIAL_FORM,У строю
+
+STR_AGE_ACTUAL,Давність
+STR_AGE_5MIN,5 хвилин
+STR_AGE_10MIN,10 хвилин
+STR_AGE_15MIN,15 хвилин
+STR_AGE_30MIN,30 хвилин
+STR_AGE_60MIN,1 година
+STR_AGE_120MIN,2 години
+STR_AGE_UNKNOWN,Невідомо
+
+STR_SENSORACTIV_NONE,Ні
+STR_SENSORACTIV_ANYBODY,Хто-небудь
+STR_SENSORACTIV_ALPHA,Альфа
+STR_SENSORACTIV_BRAVO,Браво
+STR_SENSORACTIV_CHARLIE,Чарлі
+STR_SENSORACTIV_DELTA,Дельта
+STR_SENSORACTIV_ECHO,Ехо
+STR_SENSORACTIV_FOXTROT,Фокстрот
+STR_SENSORACTIV_GOLF,Гольф
+STR_SENSORACTIV_HOTEL,Хотел
+STR_SENSORACTIV_STATIC,Статичний об'єкт
+STR_SENSORACTIV_VEHICLE,Машина
+STR_SENSORACTIV_GROUP,Увесь загін
+STR_SENSORACTIV_LEADER,Командир загону
+STR_SENSORACTIV_MEMBER,Будь-який член загону
+
+STR_SENSORTYPE_NONE,Ні
+STR_SENSORTYPE_GUARD_EAST,Охороняється НАТО
+STR_SENSORTYPE_GUARD_WEST,Охороняється СРСР
+STR_SENSORTYPE_GUARD_GUERRILA,Охороняється Опором
+STR_SENSORTYPE_SWITCH,Перемикач
+STR_SENSORTYPE_END1,Фінал #1
+STR_SENSORTYPE_END2,Фінал #2
+STR_SENSORTYPE_END3,Фінал #3
+STR_SENSORTYPE_END4,Фінал #4
+STR_SENSORTYPE_END5,Фінал #5
+STR_SENSORTYPE_END6,Фінал #6
+STR_SENSORTYPE_LOOSE,Поразка
+
+STR_SPEED_UNCHANGED,Без змін
+STR_SPEED_LIMITED,Обмежена
+STR_SPEED_NORMAL,Нормальна
+STR_SPEED_FULL,Повна
+
+STR_COMBAT_UNCHANGED,Без змін
+STR_COMBAT_CARELESS,Неуважний
+STR_COMBAT_SAFE,Обережний
+STR_COMBAT_AWARE,Уважний
+STR_COMBAT_COMBAT,Войовничий
+STR_COMBAT_STEALTH,Прихований
+
+COMMENT,Текст основної карти
+STR_MM_UNITS,БІЙЦІ:
+STR_MM_POSITION,ПОЗИЦІЯ %s
+STR_MM_LOCATION,ЛОКАЦІЯ %s
+STR_MM_CHECKPOINT,КОНТРОЛЬНИЙ ПУНКТ
+STR_MM_NORMAL, - %s
+STR_MM_AWAY, - %s (Віддалення)
+STR_MM_CARGO, - %s (На борту)
+STR_MM_LEADERAWAY,%s (Віддалення)
+
+COMMENT,Ефекти камери
+STR_CAMEFFECT_NONE,НІ
+STR_CAMEFFECT_STATIC,СТАТИЧНА
+STR_CAMEFFECT_TRACKING,СТАТИЧНА З НАБЛИЖЕННЯМ
+STR_CAMEFFECT_FOLLOW_NEAR,СЛІДУЄ ПОРУЧ
+STR_CAMEFFECT_FOLLOW_FAR,СЛІДУЄ ВДАЛИНІ
+STR_CAMEFFECT_EXTERNAL,ЗОВНІШНЯ
+STR_CAMEFFECT_EXTERNAL_FIX,ЗОВНІШНЯ ФІКСОВАНА
+STR_CAMEFFECT_ALIGNED,ПРИВ'ЯЗАНА
+STR_CAMEFFECT_ZOOMIN,ЗБІЛЬШЕННЯ
+STR_CAMEFFECT_ZOOMOUT,ЗМЕНШЕННЯ
+STR_CAMEFFECT_BOOMANDZOOM,ВИБУХ І НАБЛИЖЕННЯ
+STR_CAMEFFECT_TRANSITION,ПЕРЕХІДНА
+STR_CAMEFFECT_TERMINATE,ПЕРЕРВАТИ
+
+STR_CAMEFFECT_TOP,УГОРІ
+STR_CAMEFFECT_LEFT,ЛІВОРУЧ
+STR_CAMEFFECT_RIGHT,ПРАВОРУЧ
+STR_CAMEFFECT_FRONT,ФРОНТАЛЬНА
+STR_CAMEFFECT_BACK,ПОЗАДУ
+STR_CAMEFFECT_LEFTFRONT,ЛІВИЙ ФРОНТ
+STR_CAMEFFECT_RIGHTFRONT,ПРАВИЙ ФРОНТ
+STR_CAMEFFECT_LEFTBACK,ЛІВОРУЧ І ПОЗАДУ
+STR_CAMEFFECT_RIGHTBACK,ПРАВОРУЧ І ПОЗАДУ
+STR_CAMEFFECT_LEFTTOP,ЛІВОРУЧ УГОРІ
+STR_CAMEFFECT_RIGHTTOP,ПРАВОРУЧ УГОРІ
+STR_CAMEFFECT_FRONTTOP,ФРОНТАЛЬНА ЗГОРИ
+STR_CAMEFFECT_BACKTOP,ПОЗАДУ ВГОРІ
+STR_CAMEFFECT_BOTTOM,ЗНИЗУ
+
+STR_TITTYPE_NONE,НІ
+STR_TITTYPE_OBJECT,ОБ'ЄКТ
+STR_TITTYPE_RESOURCE,РЕСУРС
+STR_TITTYPE_TEXT,ТЕКСТ
+
+STR_TITEFFECT_PLAIN,ЗВИЧАЙНИЙ
+STR_TITEFFECT_PLAIN_DOWN,НИЖНІЙ РЕГІСТР
+STR_TITEFFECT_BLACK,ЧОРНИЙ
+STR_TITEFFECT_BLACKFADED,ЧОРНИЙ НАПІВПРОЗОРИЙ
+STR_TITEFFECT_BLACKOUT,ЧОРНИЙ КОНТУР
+STR_TITEFFECT_BLACKIN,ЧОРНЕ ТИСНЕННЯ
+STR_TITEFFECT_WHITEOUT,БІЛИЙ КОНТУР
+STR_TITEFFECT_WHITEIN,БІЛЕ ТИСНЕННЯ
+
+STR_SECTION_MISSION,Місія
+STR_SECTION_INTRO,Вступ
+STR_SECTION_OUTRO_WIN,Фінал - перемога
+STR_SECTION_OUTRO_LOOSE,Фінал - поразка
+STR_SECTION_CUTSCENE,Ролик #%d
+
+COMMENT,Помилки у виразах
+STR_EVAL_GEN,Загальна помилка виразу
+STR_EVAL_EXPO,Експонента перевищила межі або неправильна
+STR_EVAL_NUM,Неправильне значення у виразі
+STR_EVAL_VAR,Невизначена змінна у виразі
+STR_EVAL_BAD_VAR,Зарезервована змінна у виразі
+STR_EVAL_DIV_ZERO,Ділення на нуль
+STR_EVAL_TG90,Тангенс 90 градусів
+STR_EVAL_OPENB,Пропущено (
+STR_EVAL_CLOSEB,Пропущено )
+STR_EVAL_EQU,Пропущено =
+STR_EVAL_SEMICOLON,Пропущено
+STR_EVAL_OPER,Невідомий оператор %s
+STR_EVAL_LINE_LONG,Надто довгий рядок
+STR_EVAL_TYPE,"Тип %s, очікувався %s", 
+STR_EVAL_NAMESPACE,Локальна змінна в області глобальних змінних,
+STR_EVAL_DIM,"%d елементів надано, %d очікувалося", 
+
+COMMENT,Типи у виразах,
+STR_EVAL_TYPEANY,Будь-який,
+STR_EVAL_TYPESCALAR,Число,
+STR_EVAL_TYPEBOOL,Логічний,
+STR_EVAL_TYPEARRAY,Масив,
+STR_EVAL_TYPESTRING,Рядок,
+STR_EVAL_TYPENOTHING,Нічого,
+STR_EVAL_TYPEOBJECT,Об'єкт,
+STR_EVAL_TYPEVECTOR,Вектор,
+STR_EVAL_TYPETRANS,Перетворення,
+STR_EVAL_TYPEORIENT,Орієнтація,
+STR_EVAL_TYPESIDE,Сторона,
+STR_EVAL_TYPEGROUP,Група
+
+COMMENT,Тексти заголовків
+STR_TIT_BOH_INT,Фірма 1С
+STR_TIT_PRESENTS,представляє
+STR_TIT_AGAMEBY,гру
+STR_TIT_PRODUCER,виробництва
+STR_TIT_LEAD_PROGRAM,Головний програміст
+STR_TIT_ADD_PROGRAM,Програміст ШІ
+STR_TIT_LEAD_GRAPHICS,Головний художник
+STR_TIT_ADD_GRAPHICS,Команда
+
+STR_TIT_MAREK_S,Marek Spanel
+STR_TIT_ONDRA_S,Ondrej Spanel
+STR_TIT_JIRKA_M,Jiri Martinek
+STR_TIT_HONZA_H,Jan Hovora
+STR_TIT_PETR_P,Petr Pechar - Viktor Bocan - Vojtech Novak - Honza Kraml
+STR_TIT_MICHAL_V,Michal Vondracek
+
+COMMENT,Рядки в ресурсах
+COMMENT,Загальні об'єкти
+STR_DISP_OK,ОК
+STR_DISP_CANCEL,Назад
+STR_DISP_CLOSE,Закрити
+STR_DISP_DEFAULT,Скинути
+STR_DISP_NEW,Новий
+STR_DISP_DELETE,Видалити
+STR_DISP_EDIT,Редагувати
+STR_DISP_CONTINUE,Далі
+STR_DISP_ERROR,Помилка - замінити
+
+COMMENT,Головний екран
+STR_DISP_MAIN_GAME,КАМПАНІЯ
+STR_DISP_MAIN_OPTIONS,ПАРАМЕТРИ
+STR_DISP_MAIN_SINGLE,МІСІЇ
+STR_DISP_MAIN_CUSTOM,РЕДАКТОР
+STR_DISP_MAIN_MULTI,МЕРЕЖЕВА ГРА
+STR_DISP_MAIN_QUIT,ВИХІД
+STR_DISP_MAIN_CREDITS,Автори
+STR_DISP_MAIN_ARCADE,Налагодження аркади
+STR_DISP_MAIN_CONTINUE,ДАЛІ
+STR_DISP_MAIN_DESIGN,УСІ МІСІЇ (ДЛЯ ДИЗАЙНЕРІВ)
+
+STR_DISP_MAIN_SAVE,Тестове збереження
+STR_DISP_MAIN_LOAD,Тестове завантаження
+
+COMMENT,Екран одиночної гри
+STR_DISP_SINGLE_TITLE,Одиночні місії
+
+COMMENT,Екран гри
+STR_DISP_GAME_SELECT,Вибрати гру:
+STR_DISP_GAME_NEW,Нова гра
+STR_DISP_GAME_NAME,Ім'я:
+STR_DISP_GAME_SIDE,Вибір сторони:
+STR_DISP_GAME_WEST,НАТО
+STR_DISP_GAME_EAST,СРСР
+STR_DISP_GAME_GUERRILA,Опір
+
+COMMENT,Екран вибіркової гри
+STR_DISP_CUST_PLAY,Почати
+STR_CUST_EDIT,Редагувати
+STR_CUST_NEW,Нова
+
+COMMENT,Екран кампанії
+STR_DISP_CAMPAIGN_REPLAY,Перегляд
+STR_DISP_CAMPAIGN_FLASHPOINT,FLASHPOINT
+STR_DISP_CAMPAIGN_CONTENTS,Зміст:
+
+COMMENT,Екран аркадної гри
+STR_DISP_GAME_ARCADE,Аркадна гра
+
+COMMENT,Екран налаштувань
+STR_DISP_OPTIONS_TITLE,Налаштування
+STR_DISP_OPTIONS_VIDEO,Відео
+STR_DISP_OPTIONS_AUDIO,Звук
+STR_DISP_OPTIONS_CONFIGURE,Керування
+STR_DISP_OPTIONS_DIFFICULTY,Складність
+
+STR_DISP_OPT_VISUALS,Ефекти
+STR_DISP_OPT_QUALITY,Якість зображення:
+STR_DISP_OPT_VISIBILITY,Видимість:
+STR_DISP_OPT_FRAMERATE,Частота:
+STR_DISP_OPT_TEXTURES,Якість текстур
+STR_DISP_OPT_GAMMA,Гама:
+STR_DISP_OPT_BRIGHT,Яскравість:
+STR_DISP_OPT_RESOLUTION,Роздільна здатність:
+STR_DISP_OPT_REFRESH,Частота оновлення:
+STR_DISP_OPT_OBJSHADOWS,Тіні об'єктів:
+STR_DISP_OPT_VEHSHADOWS,Тіні машин:
+STR_DISP_OPT_CLOUDLETS,Хмари:
+STR_DISP_OPT_HWTL,Апаратний T&L:
+
+STR_DISP_OPT_VOLUMES,Гучність
+STR_DISP_OPT_MUSIC,Музика:
+STR_DISP_OPT_EFFECTS,Ефекти:
+STR_DISP_OPT_VOICES,Радіо:
+STR_DISP_OPT_SAMPLING,Семплювання:,
+STR_DISP_OPT_HWACC,Апаратне прискорення:,
+STR_DISP_OPT_EAX,EAX:,
+STR_DISP_OPT_SINGLE_VOICE,Голоси:,
+
+COMMENT,Екран конфігурації,
+STR_DISP_CONF_NAME,Ім'я,
+STR_DISP_CONF_KEYS,Клавіші,
+STR_DISP_CONF_RES,"Зарезервовані клавіші: Esc, F1..F12, 1...0, Backspace", 
+STR_DISP_CONF_SENS,Чутливість миші,
+STR_DISP_CONF_XAXIS,Вісь X,
+STR_DISP_CONF_YAXIS,Вісь Y,
+STR_DISP_CONF_MOUSE_BUTTON,Основна кнопка миші:,
+
+COMMENT,Екран налаштування складності,
+STR_DISP_DIFF_NAME,Ім'я,
+STR_DISP_DIFF_CADET,Кадет
+STR_DISP_DIFF_VETERAN,Ветеран
+
+COMMENT,Екран мережевої гри
+STR_DISP_MULTI_NEW,Нова
+STR_DISP_MULTI_JOIN,Приєднатися
+STR_DISP_MULTI_SESSIONS,Активна сесія:
+
+STR_DISP_PASSWORD_TITLE,Пароль
+STR_DISP_PASSWORD,Пароль:
+
+STR_DISP_IP_TITLE,IP сервера
+STR_DISP_IP_ADDRESS,Адреса:
+
+STR_DISP_SERVER_TITLE,Створити гру
+STR_DISP_SERVER_ISLAND,Острів:
+STR_DISP_SERVER_MISSION,Місія:
+STR_DISP_SERVER_EDITOR,Редактор
+
+STR_DISP_CLIENT_TEXT,Очікування відповіді сервера
+
+STR_DISP_SRVSETUP_TITLE,Налаштування сервера
+STR_DISP_CLISETUP_TITLE,Налаштування клієнта
+STR_DISP_SRVSETUP_PLAYERS,Гравці
+STR_DISP_SRVSETUP_UNITS,Машини
+STR_DISP_SRVSETUP_ISLAND,Острів:
+STR_DISP_SRVSETUP_NAME,Місія:
+STR_DISP_SRVSETUP_DESC,Опис:
+STR_DISP_SRVSETUP_ASSIGN,Призначити
+STR_DISP_SRVSETUP_UNASSIGN,Скасувати призначення
+STR_DISP_SRVSETUP_RANDOM,Випадково
+
+STR_DISP_SRVSIDE_POOL,Резерв:,
+STR_DISP_SRVSIDE_WEST,НАТО:,
+STR_DISP_SRVSIDE_EAST,СРСР:,
+STR_DISP_SRVSIDE_RESIST,Опір:,
+STR_DISP_SRVSIDE_CIVIL,Цивільні:,
+
+STR_DISP_MPROLE_ROLES,Ролі:,
+
+STR_DISP_SERVER_READY,Почати,
+STR_DISP_CLIENT_READY,Готовий,
+
+STR_DISP_CLIENT_WAIT_TEXT,"Створюється гра, зачекайте трохи...", 
+
+STR_DISP_MP_PLAYERS,Гравці:,
+STR_DISP_MP_PLAYERS_TITLE,Гравці,
+STR_DISP_MP_PL,Гравець:,
+STR_DISP_MP_PL_NAME,Ім'я:
+STR_DISP_MP_PL_MAIL,E-mail:
+STR_DISP_MP_PL_ICQ,ICQ:
+STR_DISP_MP_PL_REMARK,Примітка:
+STR_DISP_MP_SQ,Загін:
+STR_DISP_MP_SQ_NAME,Ім'я:
+STR_DISP_MP_SQ_ID,Номер:
+STR_DISP_MP_SQ_MAIL,E-mail:
+STR_DISP_MP_SQ_WEB,Мережа:
+STR_DISP_MP_SQ_PICTURE,Фото:
+STR_DISP_MP_SQ_TITLE,Позивний:
+
+COMMENT,Екран тестового збереження
+STR_DISP_SAVE_NAME,Тест
+
+COMMENT,Екран брифінгу
+STR_DISP_BRIEF_TITLE,Брифінг місії
+IDS_LOADING,Читання стану місії
+
+COMMENT,Екран початку ходу
+STR_DISP_TURN_TITLE,Хід
+
+COMMENT,Екран повної перемоги
+STR_DISP_WIN_TITLE,ТЕСТОВИЙ ЕКРАН - НАТИСНІТЬ ДАЛІ
+
+COMMENT,Екран повної поразки
+STR_DISP_LOSS_TITLE,ДАЛІ
+
+COMMENT,Екран підготовки
+STR_DISP_STAT_KILLED,ЗНИЩЕНО
+STR_DISP_STAT_BY_YOU,ВАМИ
+STR_DISP_STAT_BY_GRP,ВАШИМ ЗАГОНОМ
+STR_DISP_STAT_TOTAL,УСЬОГО
+
+STR_DISP_BRIEFING,Брифінг
+STR_DISP_DEBRIEFING,Підсумок
+STR_DISP_DEBRIEFING_RESTART,Спочатку
+
+COMMENT,Екран загиблого гравця
+STR_DISP_KILL_TITLE,ВИ ЗАГИНУЛИ
+STR_DISP_KILL_RETRY,Заново
+STR_DISP_KILL_CONTINUE,Далі
+
+COMMENT,Екран вибору острова
+STR_DISP_MISSION_EDITOR,Редактор
+STR_DISP_SELECT_ISLAND,Вибрати острів
+
+COMMENT,Екран вибіркової аркади
+STR_DISP_ARCMAP_INTEL,Розвідка
+STR_DISP_ARCMAP_LOAD,Завантажити
+STR_DISP_ARCMAP_MERGE,Зібрати
+STR_DISP_ARCMAP_SAVE,Зберегти
+STR_DISP_ARCMAP_CLEAR,Очистити
+STR_DISP_ARCMAP_ADD_SECTION,Додати ролик
+STR_DISP_ARCMAP_PREVIEW,Перегляд
+STR_DISP_ARCMAP_CONTINUE,Далі
+STR_DISP_ARCMAP_UNITS,Юніти F1
+STR_DISP_ARCMAP_GROUPS,Загони F2
+STR_DISP_ARCMAP_SENSORS,Тригери F3
+STR_DISP_ARCMAP_WAYPOINTS,Точки маршруту F4
+STR_DISP_ARCMAP_SYNCHRONIZE,Синхронізація F5
+STR_DISP_ARCMAP_MARKERS,Позначки F6
+STR_DISP_ARCMAP_EXIT,Вихід
+
+STR_DISP_ARCUNIT_SIDE,Сторона:
+STR_DISP_ARCUNIT_CLASS,Клас:
+STR_DISP_ARCUNIT_VEHICLE,Юніт:
+STR_DISP_ARCUNIT_RANK,Звання:
+STR_DISP_ARCUNIT_AZIMUT,Азимут:
+STR_DISP_ARCUNIT_CTRL,Керування:
+STR_DISP_ARCUNIT_HEALTH,Здоров'я/броня
+STR_DISP_ARCUNIT_FUEL,Пальне
+STR_DISP_ARCUNIT_AMMO,Боєприпаси
+STR_DISP_ARCUNIT_SPECIAL,Спец.:
+STR_DISP_ARCUNIT_AGE,Датування:
+STR_DISP_ARCUNIT_PLACE,Радіус розміщення:
+STR_DISP_ARCUNIT_PRESENCE,Імовірність присутності:
+STR_DISP_ARCUNIT_PRESENCE_COND,Умови присутності:
+STR_DISP_ARCUNIT_TEXT,Ім'я:
+STR_DISP_ARCUNIT_LOCK,Стан:
+STR_DISP_ARCUNIT_INIT,Ініціалізація:
+STR_DISP_ARCUNIT_SKILL,Досвід:
+
+STR_DISP_ARCGRP_TITLE,Розмістити загін
+STR_DISP_ARCGRP_SIDE,Сторона:
+STR_DISP_ARCGRP_TYPE,Тип:
+STR_DISP_ARCGRP_NAME,Ім'я:
+
+STR_DISP_ARCWP_TYPE,Вибрати тип:
+STR_DISP_ARCWP_SEQ,Наказ точки маршруту:
+STR_DISP_ARCWP_DESC,Опис:
+STR_DISP_ARCWP_SEMAPHORE,Бойовий режим:
+STR_DISP_ARCWP_FORM,Шикування:
+STR_DISP_ARCWP_SPEED,Швидкість:
+STR_DISP_ARCWP_COMBAT,Поведінка:
+STR_DISP_ARCWP_PLACE,Радіус розміщення:
+STR_DISP_ARCWP_EFFECTS,Ефекти
+STR_DISP_ARCWP_TIMEOUT,Затримка
+STR_DISP_ARCWP_TIMEOUT_MIN,Мін:
+STR_DISP_ARCWP_TIMEOUT_MAX,Макс:
+STR_DISP_ARCWP_TIMEOUT_MID,Сер:
+STR_DISP_ARCWP_HOUSEPOS,Позиція в будинку:
+STR_DISP_ARCWP_EXPACTIV,При активації:
+STR_DISP_ARCWP_EXPCOND,Умова:
+STR_DISP_ARCWP_SHOW_NEVER,Не показувати
+STR_DISP_ARCWP_SHOW_EASY,Кадет
+STR_DISP_ARCWP_SHOW_ALWAYS,Завжди показувати
+STR_DISP_ARCWP_SCRIPT,Скрипт:
+
+STR_DISP_ARCEFF_TITLE,Редагувати ефекти
+STR_DISP_ARCEFF_CAMERA,Камера:
+STR_DISP_ARCEFF_CAMTYPE,Ефект:
+STR_DISP_ARCEFF_CAMPOS,Позиція:
+STR_DISP_ARCEFF_SOUNDS,Звуки:
+STR_DISP_ARCEFF_SOUND_ANON,Звук:
+STR_DISP_ARCEFF_VOICE,Голос:
+STR_DISP_ARCEFF_MUSIC,Музика:
+STR_DISP_ARCEFF_SOUND_ENV,Оточення:
+STR_DISP_ARCEFF_SOUND_DET,Тригер:
+STR_DISP_ARCEFF_TRACK,Трек:
+STR_DISP_ARCEFF_TITLES,Заголовки:
+STR_DISP_ARCEFF_TITTYPE,Тип:
+STR_DISP_ARCEFF_TITEFF,Ефект:
+STR_DISP_ARCEFF_TITTEXT,Текст:
+STR_DISP_ARCEFF_ACTIVATION,Активація:
+STR_DISP_ARCEFF_EVERYBODY,Усі
+STR_DISP_ARCEFF_PLAYERONLY,Лише гравець
+
+STR_DISP_ARCSENS_TITLE,Редагувати тригер
+STR_DISP_ARCSENS_A,Вісь а
+STR_DISP_ARCSENS_B,Вісь б
+STR_DISP_ARCSENS_ANGLE,Кут
+STR_DISP_ARCSENS_ELLIPSE,Еліпс
+STR_DISP_ARCSENS_RECT,Прямокутник
+STR_DISP_ARCSENS_ACTIV,Активація
+STR_DISP_ARCSENS_PRESYES,Присутні
+STR_DISP_ARCSENS_PRESNO,Відсутні
+STR_DISP_ARCSENS_DETWEST,НАТО
+STR_DISP_ARCSENS_DETEAST,СРСР
+STR_DISP_ARCSENS_DETGUERRILA,Опір
+STR_DISP_ARCSENS_DETCIVILIAN,Цивільні
+STR_DISP_ARCSENS_ONCE,Одноразово
+STR_DISP_ARCSENS_REPEAT,Повторювано
+STR_DISP_ARCSENS_COUNTDOWN,Зворотний відлік
+STR_DISP_ARCSENS_TIMEOUT,Затримка
+STR_DISP_ARCSENS_TIMEOUT_MIN,Мін:
+STR_DISP_ARCSENS_TIMEOUT_MAX,Макс:
+STR_DISP_ARCSENS_TIMEOUT_MID,Сер:
+STR_DISP_ARCSENS_TYPE,Тип
+STR_DISP_ARCSENS_OBJECT,Об'єкт
+STR_DISP_ARCSENS_TEXT,Текст
+STR_DISP_ARCSENS_EFFECTS,Ефекти
+STR_DISP_ARCSENS_EXPCOND,Умова
+STR_DISP_ARCSENS_EXPACTIV,При активації
+STR_DISP_ARCSENS_EXPDESACTIV,При деактивації
+STR_DISP_ARCSENS_NAME,Ім'я:
+
+STR_DISP_ARCMARK_NAME,Ім'я:
+STR_DISP_ARCMARK_COLOR,Колір:
+STR_DISP_ARCMARK_ICON,Зображення
+STR_DISP_ARCMARK_RECT,Прямокутник
+STR_DISP_ARCMARK_ELLIPSE,Еліпс
+STR_DISP_ARCMARK_A,Вісь а
+STR_DISP_ARCMARK_B,Вісь б
+STR_DISP_ARCMARK_ANGLE,Кут:
+STR_DISP_ARCMARK_TEXT,Текст:
+
+STR_DISP_TEMPL_SAVE,Зберегти місію
+STR_DISP_TEMPL_LOAD,Завантажити місію
+STR_DISP_TEMPL_NAME,Назва:
+STR_DISP_TEMPL_MODE,Зберегти як:
+STR_DISP_TEMPL_ISLAND,Острів:
+
+STR_DISP_INTEL_TITLE,Розвідка
+STR_DISP_INTEL_WEATHER,Погода
+STR_DISP_INTEL_FORECAST,Прогноз
+STR_DISP_INTEL_DATE,Дата:
+STR_DISP_INTEL_TIME,Час:
+STR_DISP_INTEL_BRIEFING,Брифінг
+STR_DISP_INTEL_NAME,Назва:
+STR_DISP_INTEL_DESC,Опис:
+STR_DISP_INTEL_RESISTANCE,Опір на стороні
+STR_DISP_INTEL_NONE_FRIENDLY,Нікого
+STR_DISP_INTEL_WEST_FRIENDLY,НАТО
+STR_DISP_INTEL_EAST_FRIENDLY,СРСР
+STR_DISP_INTEL_BOTH_FRIENDLY,Усіх
+
+STR_DISP_GR_WAYPOINTS,Точки маршруту (F1)
+STR_DISP_GR_SYNCHRONIZE,Синхронізація (F2)
+
+COMMENT,Екран входу гравця
+STR_DISP_LOGIN_TITLE,Вибрати гравця
+STR_DISP_LOGIN_USER,Гравці:
+
+STR_DISP_NEW_USER_NAME,Ім'я гравця:
+STR_DISP_NEW_USER_FACE,Обличчя:
+STR_DISP_NEW_USER_GLASSES,Окуляри:
+STR_DISP_NEW_USER_SPEAKER,Голос:
+STR_DISP_NEW_USER_PITCH,Тон:
+STR_DISP_NEW_USER_SQUAD,URL загону:
+
+COMMENT,Екран чату
+STR_DISP_CHAT_TITLE,Чат
+STR_DISP_CHAT_SEND,Готово
+
+COMMENT,Екран перехоплення
+STR_DISP_INT_TITLE,Пауза
+STR_DISP_INT_ABORT,Перервати
+STR_DISP_INT_CONTINUE,У гру
+STR_DISP_INT_OPTIONS,Налаштування
+STR_DISP_INT_LOAD,Завантажити
+STR_DISP_INT_SAVE,Зберегти
+STR_DISP_INT_RETRY,Заново
+
+COMMENT,Екран завершення місії
+STR_DISP_ME_ABORT,Завершити
+STR_DISP_ME_RETRY,Заново
+STR_DISP_ME_LOAD,Завантажити
+
+COMMENT,Екран підказки HintC
+STR_DISP_HINTC_CONTINUE,Далі
+
+COMMENT,Меню наказів
+STR_REPLY,Додатково
+STR_MENU_STATUS,Стан
+STR_REPLY_MENU,Віддати наказ
+STR_REPLY_DONE,Готово
+STR_REPLY_FAIL,Провал
+STR_REPLY_COPY,Прийняв
+STR_REPLY_REPEAT,Повторити
+STR_REPLY_WHERE_ARE_YOU,Де ви?
+STR_REPLY_ENGAGING,Атакую
+STR_REPLY_UNDER_FIRE,Під вогнем
+STR_REPLY_HIT,Мене підбито!
+STR_REPLY_ONE_LESS,Одним менше
+STR_REPLY_FIREREADY,Готовий до бою
+STR_REPLY_FIRENOTREADY,Не можу стріляти
+STR_REPLY_KILLED,... мертвий
+STR_REPLY_INJURED,Поранений
+STR_REPLY_FUEL_LOW,Мало пального
+STR_REPLY_AMMO_LOW,Мало боєприпасів
+
+STR_CALL_SUPPORT,Викликати підтримку
+STR_SUPPORT_MENU,Викликати підтримку
+STR_SUPPORT_MEDIC,Санітар
+STR_SUPPORT_REPAIR,Технічна допомога
+STR_SUPPORT_REARM,Боєприпаси
+STR_SUPPORT_REFUEL,Заправник
+STR_SUPPORT_DONE,Готово
+
+STR_COMMAND,Розпорядження
+STR_MOVE_OTHER,Інший
+STR_MOVE_DIR,Напрямок руху
+STR_WATCH_DIR,Куди дивитися
+STR_MOVE_N,Північ
+STR_MOVE_NE,Північний схід
+STR_MOVE_E,Схід
+STR_MOVE_SE,Південний схід
+STR_MOVE_S,Південь
+STR_MOVE_SW,Південний захід
+STR_MOVE_W,Захід
+STR_MOVE_NW,Північний захід
+STR_MOVE_DIST,Відстань
+STR_MOVE_50,50м
+STR_MOVE_100,100м
+STR_MOVE_200,200м
+STR_MOVE_500,500м
+STR_MOVE_1000,1км
+STR_MOVE_2000,2км
+STR_TEAM,Команда
+STR_TEAM_MAIN,Білі
+STR_TEAM_RED,Червоні
+STR_TEAM_GREEN,Зелені,,,,,
+STR_TEAM_BLUE,Сині,,,,,
+STR_TEAM_YELLOW,Жовті,,,,,
+STR_ASSIGN,Призначити,,,,,
+STR_ASSIGN_MAIN,Призначити білих,,,,,
+STR_ASSIGN_RED,Призначити червоних,,,,,
+STR_ASSIGN_GREEN,Призначити зелених,,,,,
+STR_ASSIGN_BLUE,Призначити синіх,,,,,
+STR_ASSIGN_YELLOW,Призначити жовтих,,,,,
+STR_FORMATION,Шикування,,,,,
+STR_STATUS,Стан,,,,,
+COMMENT,STR_MENU_TANK,STR_MENU_TANK,STR_MENU_TANK,STR_MENU_TANK,STR_MENU_TANK,Танк
+STR_MENU_TARGET,Ціль,,,,,
+
+STR_WATCH_TARGET,Ціль,,,,,
+STR_LOOK_AROUND,Оглянути горизонт,,,,,
+
+STR_HIDE_MENU,Закрити,
+STR_CANCEL_MENU,,
+STR_MORE_MENU,Докладніше,
+STR_TARGET_MENU,%s,
+STR_TARGET_MENU_SENSOR,"%s, %d"
+STR_TARGET_MENU_GROUP,%s,
+
+STR_GETIN_POS,На місце...,
+STR_GETIN_POS_ANY,Будь-яке,
+STR_GETIN_POS_DRIVER,Водія,
+STR_GETIN_POS_PILOT,Пілота,
+STR_GETIN_POS_COMM,Командира,
+STR_GETIN_POS_GUNN,Стрільця,
+STR_GETIN_POS_CARGO,У кузов,
+
+COMMENT,STR_TANK_NEXTWP,STR_TANK_NEXTWP,STR_TANK_NEXTWP,STR_TANK_NEXTWP,STR_TANK_NEXTWP,Наст. точка
+COMMENT,STR_TANK_MANUAL,STR_TANK_MANUAL,STR_TANK_MANUAL,STR_TANK_MANUAL,STR_TANK_MANUAL,Ручне керування
+COMMENT,STR_TANK_COMMAND,STR_TANK_COMMAND,STR_TANK_COMMAND,STR_TANK_COMMAND,STR_TANK_COMMAND,Керування командиром
+
+COMMENT,Стан підменю,,,,,
+
+STR_REPORT,Доповідь про стан,,,,,
+
+COMMENT,STR_ANS_MIS_FAIL,STR_ANS_MIS_FAIL,STR_ANS_MIS_FAIL,STR_ANS_MIS_FAIL,STR_ANS_MIS_FAIL,МІСІЮ ПРОВАЛЕНО
+COMMENT,STR_PREV_WAYPOINT,STR_PREV_WAYPOINT,STR_PREV_WAYPOINT,STR_PREV_WAYPOINT,STR_PREV_WAYPOINT,ПОПЕРЕДНЯ ТОЧКА
+COMMENT,STR_NEXT_WAYPOINT,STR_NEXT_WAYPOINT,STR_NEXT_WAYPOINT,STR_NEXT_WAYPOINT,STR_NEXT_WAYPOINT,НАСТУПНА ТОЧКА МАРШРУТУ
+
+COMMENT,Шкала поступу,,,,,
+
+STR_LOAD_INIT,Зворотний відлік...,,,,,
+STR_LOAD_WORLD,Завантаження...,,,,,
+STR_LOAD_MISSION,Зачекайте трохи...
+STR_LOAD_INTRO,Зачекайте трохи...
+STR_LOAD_GAME,Читання даних місії...
+STR_SAVE_GAME,Збереження даних місії...
+STR_AUTOSAVE_GAME,Автозбереження...
+STR_WAIT_NETWORK,Очікування супротивника...
+STR_NETWORK_SEND,Надсилання даних...
+STR_NETWORK_RECEIVE,Отримання даних...
+STR_NETWORK_RECEIVE_MISSION,Завантаження файлу місії (%d KB / %d KB)
+STR_CREATE_SERVER,Створення сервера...
+STR_CREATE_CLIENT,Відкриття клієнта...
+STR_SHUTDOWN,Закриття гри...
+
+COMMENT,Радіопротокол
+STR_WORD_ALL,УСІ 
+STR_WORD_ALLGROUP,УСІМ
+STR_WORD_ENEMY,ВОРОГ - 
+STR_WORD_FRIENDLY,
+STR_WORD_NEUTRAL,
+STR_WORD_UNKNOWN,
+STR_WORD_TEAM_MAIN,БІЛИМ
+STR_WORD_TEAM_RED,ЧЕРВОНИМ
+STR_WORD_TEAM_GREEN,ЗЕЛЕНИМ
+STR_WORD_TEAM_BLUE,СИНІМ
+STR_WORD_TEAM_YELLOW,ЖОВТИМ
+
+STR_WORD_AT1,НА 1 ГОДИНУ
+STR_WORD_AT2,НА 2 ГОДИНИ
+STR_WORD_AT3,НА 3 ГОДИНИ
+STR_WORD_AT4,НА 4 ГОДИНИ
+STR_WORD_AT5,НА 5 ГОДИН
+STR_WORD_AT6,НА 6 ГОДИН
+STR_WORD_AT7,НА 7 ГОДИН
+STR_WORD_AT8,НА 8 ГОДИН
+STR_WORD_AT9,НА 9 ГОДИН
+STR_WORD_AT10,НА 10 ГОДИН
+STR_WORD_AT11,НА 11 ГОДИН
+STR_WORD_AT12,НА 12 ГОДИН
+
+STR_WORD_DIST50,50
+STR_WORD_DIST100,100
+STR_WORD_DIST200,200
+STR_WORD_DIST500,500
+STR_WORD_DIST1000,1000
+STR_WORD_DIST2000,2000
+STR_WORD_DISTFAR,Дуже далеко
+
+STR_1_TO_LEADER,1 КОМАНДИРУ
+STR_2_TO_LEADER,2 КОМАНДИРУ
+STR_3_TO_LEADER,3 КОМАНДИРУ
+STR_4_TO_LEADER,4 КОМАНДИРУ
+STR_5_TO_LEADER,5 КОМАНДИРУ
+STR_6_TO_LEADER,6 КОМАНДИРУ
+STR_7_TO_LEADER,7 КОМАНДИРУ
+STR_8_TO_LEADER,8 КОМАНДИРУ
+STR_9_TO_LEADER,9 КОМАНДИРУ
+STR_10_TO_LEADER,10 КОМАНДИРУ
+STR_11_TO_LEADER,11 КОМАНДИРУ
+STR_12_TO_LEADER,12 КОМАНДИРУ
+
+COMMENT,Відображувані назви машин
+STR_DN_UNKNOWN,
+STR_DN_VEHICLE,БОЙОВА МАШИНА
+STR_DN_CAR,МАШИНА
+STR_DN_TANK,ТАНК
+STR_DN_APC,БМП
+STR_DN_MAN,ЛЮДИНА
+STR_DN_MAN2,ЛЮДИНА
+STR_DN_MAN3,ЛЮДИНА
+STR_DN_CIVILIAN,ЦИВІЛЬНИЙ
+STR_DN_SOLDIER,БОЄЦЬ
+STR_DN_SOLDIERFAKE,БОЄЦЬ
+STR_DN_ESOLDIERFAKE,БОЄЦЬ
+STR_DN_CIVILFAKE,БОЄЦЬ
+STR_DN_SOLDIERCAPTIVE,ПОЛОНЕНИЙ
+STR_DN_CREW,ЕКІПАЖ
+STR_DN_PILOT,ПІЛОТ
+STR_DN_LAW_SOLDIER,ГРАНАТОМЕТНИК
+STR_DN_CG_SOLDIER,ПТ БОЄЦЬ
+STR_DN_AA_SOLDIER,БОЄЦЬ З ПЗРК
+STR_DN_GRENADIER,БОЄЦЬ З ПГ
+STR_DN_MEDIC,САНІТАР
+STR_DN_MGUNNER,КУЛЕМЕТНИК
+STR_DN_MORTAR,МІНОМЕТНИК
+STR_DN_SNIPER,СНАЙПЕР
+STR_DN_AT4_SNIPER,ПТ СТРІЛЕЦЬ
+STR_DN_SABOTEUR,ДИВЕРСАНТ
+STR_DN_SABOTEURDAY,ДИВЕРСАНТ
+STR_DN_PIPE_SABOTEUR,ДИВЕРСАНТ
+STR_DN_MINER,МІНЕР
+STR_DN_GENERAL,ГЕНЕРАЛ
+STR_DN_ANGELINA,АНГЕЛІНА
+STR_DN_HELICOPTER,ГЕЛІКОПТЕР
+STR_DN_PLANE,ЛІТАК
+STR_DN_SHIP,КОРАБЕЛЬ
+STR_DN_SMALL_SHIP,МАЛИЙ КОРАБЕЛЬ
+STR_DN_BIG_SHIP,ВЕЛИКИЙ КОРАБЕЛЬ
+STR_DN_JEEP,ДЖИП
+STR_DN_JEEP_MG,ДЖИП З КУЛЕМЕТОМ
+STR_DN_ASTON,СПОРТИВНА МАШИНА
+STR_DN_SKODA,МАШИНА
+STR_DN_SKODA_YELLOW,МАШИНА (Жовта)
+STR_DN_SKODA_BLUE,МАШИНА (Синя)
+STR_DN_SKODA_RED,МАШИНА (Червона)
+STR_DN_SKODA_GREEN,МАШИНА (Зелена)
+STR_DN_5T_TRUCK,ВАНТАЖІВКА
+STR_DN_5T_TRUCK_OPEN,ВІДКРИТА ВАНТАЖІВКА
+STR_DN_REPAIT_TRUCK,МАШИНА ТЕХДОПОМОГИ
+STR_DN_REAMMO_TRUCK,МАШИНА З БОЄПРИПАСАМИ
+STR_DN_REFUEL_TRUCK,ЗАПРАВНИК
+STR_DN_OFFICER,ОФІЦЕР
+STR_DN_OFFICERNIGHT,ОФІЦЕР
+STR_DN_M1A1,M1A1
+STR_DN_M1A1_AUTO,M1A1 (автомат)
+STR_DN_M60,M60
+STR_DN_M113,M113
+STR_DN_M113_AMB,САНІТАРНИЙ M113
+STR_DN_M2_MG,КУЛЕМЕТ M2
+STR_DN_LST,МАЛИЙ ДЕСАНТНИЙ КОРАБЕЛЬ
+STR_DN_MARK_II,ДЕСАНТНИЙ КАТЕР
+STR_DN_MARK_II_AUTO,ДЕС. КАТЕР (черга)
+STR_DN_AH1,AH1
+STR_DN_PARACHUTE,ПАРАШУТИСТ
+STR_DN_UH60,UH60
+STR_DN_UH60_MG,UH60-MG
+STR_DN_A10,A10
+STR_DN_UAZ,УАЗ
+STR_DN_URAL,УРАЛ
+STR_DN_URAL_REPAIR,УРАЛ ТЕХДОПОМОГИ
+STR_DN_URAL_AMMO,УРАЛ З БОЄПРИПАСАМИ
+STR_DN_URAL_FUEL,УРАЛ ЗАПРАВНИК
+STR_DN_SCUD,СКАД
+STR_DN_RPG_SOLDIER,ГРАНАТОМЕТНИК
+STR_DN_AT4_SOLDIER,ПТ БОЄЦЬ
+STR_DN_BMP,БМП
+STR_DN_BMP_AMB,САНІТАРНИЙ БМП
+STR_DN_T72,T-72
+STR_DN_T80,Т-80
+STR_DN_T80_AUTO,T-80 (черга)
+STR_DN_ZSU,ШИЛКА
+STR_DN_MI24,Мі-24
+STR_DN_MI17,Мі-17
+STR_DN_BOAT,ДЕСАНТНИЙ КАТЕР
+STR_DN_PV3S,PV3S
+STR_DN_PV3S_REPAIR,PV3S ТЕХДОПОМОГИ
+STR_DN_PV3S_AMMO,PV3S З БОЄПРИПАСАМИ
+STR_DN_PV3S_FUEL,PV3S ЗАПРАВНИК
+STR_DN_PV3S_CIVIL,PV3S ЦИВІЛЬНИЙ
+STR_DN_PAPER_CAR,ПАПЕРОВА МАШИНА
+STR_DN_UAZG,УАЗ
+STR_DN_T55,T-55
+STR_DN_BOFORS,БОФОРС
+STR_DN_BUNKER,БУНКЕР
+STR_DN_BUILDING,БУДІВЛЯ
+STR_DN_HOUSE,БУДИНОК
+STR_DN_TOWER,ВЕЖА
+STR_DN_TARGET,ЦІЛЬ
+STR_DN_ARMORED_TARGET,БРОНЬОВАНА ЦІЛЬ
+STR_DN_CHURCH,ЦЕРКВА
+STR_DN_CHAPEL,КАПЛИЦЯ
+STR_DN_HOSPITAL,ШПИТАЛЬ,,,,,
+STR_DN_FUEL_STATION,ПАЛИВНА СТАНЦІЯ,,,,,
+STR_DN_FUEL_STATION_2,ПАЛИВНА СТАНЦІЯ (2),,,,,
+STR_DN_FUEL_STATION_3,ПАЛИВНА СТАНЦІЯ (3),,,,,
+STR_DN_DEPOT,СКЛАД,,,,,
+STR_DN_AMMO_DEPOT,СКЛАД БОЄПРИПАСІВ,,,,,
+STR_DN_REPAIR_DEPOT,МАЙСТЕРНЯ,,,,,
+STR_DN_LOGIC,НА РОЗСУД ГРИ,,,,,
+STR_DN_FX_EXPLO_GROUND_1,FxExploGround1,FxExploSol1,FxEsploTerra1,FxExploSuelo1,Bodenexplosion 1,FxExploGround1
+STR_DN_FX_EXPLO_GROUND_2,FxExploGround2,FxExploSol2,FxEsploTerra2,FxExploSuelo2,Bodenexplosion 2,FxExploGround2
+STR_DN_FX_CARTRIDGE,FxCartridge,FxCartouche,FxCartuccia,FxCartucho,Patroneneffekt,FxCartridge
+STR_DN_AMMO_CRATES,ЯЩИК З НАБОЯМИ,,,,,
+STR_DN_AMMO_CRATES_WEST,ЯЩИК З НАБОЯМИ (НАТО),,,,,
+STR_DN_AMMO_CRATES_EAST,ЯЩИК З НАБОЯМИ (СРСР),,,,,
+STR_DN_AMMO_CRATES_RES,ЯЩИК З НАБОЯМИ (Опір),,,,,
+STR_DN_MACHINE_GUN,КУЛЕМЕТ,,,,,
+STR_DN_FLAG,ПРАПОР
+STR_DN_FIRE,ВОГОНЬ
+STR_DN_TARGET_EAST,ЦІЛЬ E
+STR_DN_CESSNA_CRASH,ЗБИТИЙ ЛІТАК
+STR_DN_TENT,НАМЕТ
+STR_DN_TENT_A,НАМЕТ А
+STR_DN_TENT_OPEN,НАМЕТ (Відкр.)
+STR_DN_TENT_EAST,НАМЕТ НАТО
+STR_DN_TENT_EAST_C,НАМЕТ СРСР C
+STR_DN_MASH,ПОЛЬОВИЙ ШПИТАЛЬ
+STR_DN_DEBUG_CUBE,ТЕСТОВИЙ КУБ
+STR_DN_FORTRESS_1,ФОРТЕЦЯ 1
+STR_DN_GRAVE,МОГИЛА
+STR_DN_GRAVE_CROSS_1,МОГИЛЬНИЙ ХРЕСТ 1
+STR_DN_GRAVE_CROSS_2,МОГИЛЬНИЙ ХРЕСТ 2
+STR_DN_GRAVE_CROSS_HELMET,МОГИЛЬНИЙ ХРЕСТ З КАСКОЮ
+STR_DN_FENCE,ОГОРОЖА
+STR_DN_FENCE_WOOD,ДЕРЕВ'ЯНА ОГОРОЖА
+STR_DN_WIRE,ДРІТ
+STR_DN_FENCE_WIRE,ОГОРОЖА З КОЛЮЧОГО ДРОТУ
+STR_DN_BARREL,БОЧКА
+STR_DN_BARRELS,БОЧКА
+STR_DN_BARREL_RED,БОЧКА (Червона)
+STR_DN_BARREL_BROWN,БОЧКА (Бура)
+STR_DN_BARREL_WHITE,БОЧКА (Біла)
+STR_DN_TABLE,СТІЛ
+STR_DN_TABLEMAP,СТІЛ З КАРТОЮ
+STR_DN_TABLE_PUB, СТІЛ (бар)
+STR_DN_CHAIR,КРІСЛО
+STR_DN_CHAIR_HANGAR,АНГАРНЕ КРІСЛО
+STR_DN_CHAIR_SMALL,СТІЛЕЦЬ
+STR_DN_DANGER,ЗАГРОЗА!
+STR_DN_CHAIR_X, СТІЛЕЦЬ
+STR_DN_VIDEO,ТЕЛЕВІЗОР
+STR_DN_RADIO,РАДІО
+STR_DN_PHONEHANG,ТЕЛЕФОН
+STR_DN_PHONEBASE, ТЕЛЕФОННИЙ ВУЗОЛ
+STR_DN_CAMERA, КАМЕРА
+STR_DN_COMPUTER, КОМП'ЮТЕР
+STR_DN_TRIPOD,ТРИНОГА
+STR_DN_REST,ПІДПОРА
+STR_DN_BALL,КУЛЯ
+STR_DN_SPHERE_10000,СФЕРА 10000
+STR_DN_CRAWLING,ПЕРЕШКОДА ІЗ СІТКОЮ
+STR_DN_TRAINING_2,ПЕРЕШКОДА 2
+STR_DN_TRAINING_3,ПЕРЕШКОДА 3
+STR_DN_TRAINING_4,ПЕРЕШКОДА 4
+STR_DN_PALLET,ЛІЖКО
+STR_DN_PALLET_A,ЛІЖКО A
+STR_DN_PALLETS_C,ЛІЖКО C
+STR_DN_JEEP_WRECK_1,РОЗБИТИЙ ДЖИП 1
+STR_DN_JEEP_WRECK_2,РОЗБИТИЙ ДЖИП 2
+STR_DN_JEEP_WRECK_3,РОЗБИТИЙ ДЖИП 3
+STR_DN_M113_WRECK,РОЗБИТИЙ М113
+STR_DN_URAL_WRECK,РОЗБИТИЙ УРАЛ
+STR_DN_BODY,ТІЛО
+STR_DN_SHED,ХАТИНА
+STR_DN_OFFICE,ОФІС
+STR_DN_BARRACKS,БАРАК
+STR_DN_HANGAR,АНГАР
+STR_DN_HANGAR_HALL,ХОЛ АНГАРА
+STR_DN_HANGAR_OFFICE,ОФІС АНГАРА
+STR_DN_SHED_SMALL,САРАЙ
+STR_DN_FOUNTAIN,ФОНТАН
+STR_DN_HELI_H,ГЕЛІК.
+STR_DN_HELI_H_EMPTY,ГЕЛІК. (Невидим.)
+STR_DN_OF_LOGO,Логотип OF
+STR_DN_EMPTY,НЕМАЄ ОБ'ЄКТА
+
+STR_DN_FROG,Жаба
+STR_DN_FROGS,Жаби
+STR_DN_ALARM,Тривога
+STR_DN_BIRDSING,Спів птахів
+STR_DN_CRICKET1,Цвіркун 1
+STR_DN_CRICKET2,Цвіркун 2
+STR_DN_CRICKET3,Цвіркун 3
+STR_DN_CRICKET4,Цвіркун 4
+STR_DN_DOG,Собака
+STR_DN_COCK,Півень
+STR_DN_CHICKEN,Курка
+STR_DN_STREAM,Струмок
+STR_DN_OWL,Сова
+STR_DN_COW,Корова
+STR_DN_SORROW_DOG,Сумний собака
+STR_DN_BAD_DOG,Злий собака
+STR_DN_LITTLE_DOG,Маленький собака
+STR_DN_RAIN,Дощ
+STR_DN_SEA,Море
+STR_DN_MEADOWS,Луки
+STR_DN_TREES,Дерева
+STR_DN_HILLS,Пагорби
+STR_DN_TRACTOR,Трактор
+STR_DN_WOLF,Вовк
+STR_DN_CROW,Ворона
+STR_DN_MUSIC,Шарманка
+
+COMMENT,Відображувані назви об'єктів
+STR_DN_TREE,ДЕРЕВО
+STR_DN_BUSH,КУЩ
+STR_DN_CROSS,ХРЕСТ
+STR_DN_ROCK,КАМІНЬ
+STR_DN_FOREST,ЛІС
+
+COMMENT,Відображувані назви зброї
+STR_DN_GUN,Гармата
+STR_DN_SHELL,БФС
+STR_MN_SHELL,БФС
+STR_SN_SHELL,БФС
+STR_DN_HEAT,БЗС
+STR_MN_HEAT,БЗС
+STR_SN_HEAT,БЗС
+STR_DN_MGUN,кулемет
+STR_MN_MGUN,КУЛЕМЕТ
+STR_SN_MGUN,КУЛЕМЕТ
+STR_DN_RIFLE,гвинтівку
+STR_MN_RIFLE,магазин
+STR_SN_RIFLE,ГВИНТІВКА
+STR_DN_FIST,КУЛАК
+STR_MN_FIST,Кулак
+STR_SN_FIST,Кулак
+STR_DN_STRIKE,УДАР
+STR_MN_STRIKE,Удар
+STR_SN_STRIKE,Удар
+STR_DN_M16,M16
+STR_MN_M16,магазин M16
+STR_SN_M16,M16
+STR_DN_M16_BURST,M16 (черга)
+STR_DN_M4,XM177
+STR_MN_M4,магазин XM177
+STR_SN_M4,XM177
+STR_DN_M4_AUTO,XM-177 (автомат)
+STR_DN_AK47,AK-47
+STR_MN_AK47,магазин AK-47
+STR_SN_AK47,AK-47
+STR_DN_AK47_BURST,AK-47 (черга)
+STR_DN_AK47_AUTO,AK-47 (автомат)
+STR_DN_AK47_CZ,AK-47 CZ
+STR_DN_AK74,AK-74
+STR_MN_AK74,магазин AK-74
+STR_SN_AK74,AK-74
+STR_DN_AK74_BURST,AK-74 (черга)
+STR_DN_AK74_AUTO,AK-74 (автомат)
+STR_DN_AK74_SU,АКС-74У
+STR_DN_HK,HK
+STR_MN_HK,магазин HK
+STR_SN_HK,HK
+STR_DN_HK_AUTO,HK (автомат)
+STR_DN_SNIPER_RIFFLE,Снайперська гвинтівка
+STR_DN_M21,M21
+STR_MN_M21,магазин M21
+STR_SN_M21,M21
+STR_DN_SVD,СВД
+STR_MN_SVD,магазин СВД
+STR_SN_SVD,СВД
+STR_DN_BINOCULAR,Бінокль
+STR_DN_NV_GOGGLES,ПНБ
+STR_DN_M60_MG,M60
+STR_MN_M60_MG,магазин M60
+STR_SN_M60_MG,M60
+STR_DN_PK,ПК
+STR_MN_PK,магазин ПК
+STR_SN_PK,ПК
+STR_DN_MG30,30мм гармата
+STR_MN_MG30,30мм гармата
+STR_SN_MG30,30мм гармата
+STR_DN_AZP23,АЗП-23
+STR_MN_AZP23,АЗП-23
+STR_SN_AZP23,АЗП-23
+STR_DN_GRENADE,Граната
+STR_MN_GRENADE,гранату
+STR_SN_GRENADE,Граната
+STR_DN_RIFLE_GRENADE,Гвинтівка+ПГ
+STR_DN_M16_GRENADE,M16+M203
+STR_DN_M203,M203
+STR_DN_AK47_GRENADE,AK47+ПГ
+STR_DN_AK74_GRENADE,АК74+ПГ
+STR_DN_MORTAR_W,Міномет
+STR_MN_MORTAR_W,міномет
+STR_SN_MORTAR_W,Міномет
+STR_DN_FLARE,Сигнальний набій
+STR_MN_FLARE,сигнальний набій
+STR_SN_FLARE,Сигн.
+STR_DN_FLARE_GREEN,Сигнальний набій (Зелений)
+STR_MN_FLARE_GREEN,сигнальний набій (Зелений)
+STR_SN_FLARE_GREEN,Сигн.
+STR_DN_FLARE_RED,Сигнальний набій (Червоний)
+STR_MN_FLARE_RED,сигнальний набій (Червоний)
+STR_SN_FLARE_RED,Сигн.
+STR_DN_FLARE_YELLOW,Сигнальний набій (Жовтий)
+STR_MN_FLARE_YELLOW,сигнальний набій (Жовтий)
+STR_SN_FLARE_YELLOW,Сигн.
+STR_DN_THROW,Кинути
+STR_DN_HAND_GRENADE,Ручна граната
+STR_MN_HAND_GRENADE,ручну гранату
+STR_SN_HAND_GRENADE,РГ
+STR_DN_SMOKE,Димова шашка
+STR_MN_SMOKE,димову шашку
+STR_SN_SMOKE,Дим.
+STR_DN_SMOKE_RED,Димова шашка (Червона)
+STR_MN_SMOKE_RED,димову шашку (червону)
+STR_SN_SMOKE_RED,Дим.
+STR_DN_SMOKE_GREEN,Димова шашка (Зелена)
+STR_MN_SMOKE_GREEN,Димову шашку (зелену)
+STR_SN_SMOKE_GREEN,Дим.
+STR_DN_PUT,Встановити
+STR_DN_TIME_BOMB,Бомба з таймером
+STR_MN_TIME_BOMB,бомбу з таймером
+STR_SN_TIME_BOMB,Бомба
+STR_DN_MINE,міну
+STR_MN_MINE,Міна
+STR_SN_MINE,Міна
+STR_DN_PIPE_BOMB,пластид
+STR_MN_PIPE_BOMB,Пластид
+STR_SN_PIPE_BOMB,Пластид
+STR_DN_LAW,М72
+STR_MN_LAW,М72
+STR_SN_LAW,М72
+STR_DN_RPG,РПГ-7
+STR_MN_RPG,РПГ-7
+STR_SN_RPG,РПГ-7
+STR_DN_CARL_GUSTAV,М2 Карл Густав
+STR_MN_CARL_GUSTAV,М2 Карл Густав
+STR_SN_CARL_GUSTAV,М2 Карл Густав
+STR_DN_AT4,АТ4
+STR_MN_AT4,АТ4
+STR_SN_AT4,АТ4
+STR_DN_AA,ПЗРК
+STR_MN_AA,ПЗРК
+STR_SN_AA,ПЗРК
+STR_DN_9K32,Стріла
+STR_MN_9K32,Стрілу
+STR_SN_9K32,Стріла
+STR_DN_AT3,AT3
+STR_MN_AT3,AT3
+STR_SN_AT3,AT3
+STR_DN_TOW,ТОУ
+STR_MN_TOW,ТОУ
+STR_SN_TOW,ТОУ
+STR_DN_FFAR,FFAR
+STR_MN_FFAR,FFAR
+STR_SN_FFAR,FFAR
+STR_DN_ROCKET_57,Ракета 57мм
+STR_MN_ROCKET_57,Ракета 57мм
+STR_SN_ROCKET_57,Ракета 57мм
+STR_DN_AT6,AT6
+STR_MN_AT6,AT6
+STR_SN_AT6,AT6
+STR_DN_MAVERICK,Меверік
+STR_MN_MAVERICK,Меверік
+STR_SN_MAVERICK,Меверік
+STR_DN_HORN,Клаксон
+STR_DN_PHONE,Телефон
+
+COMMENT,Сторони світу
+STR_Q_NORTH,ПІВНІЧ
+STR_Q_NORTH_EAST,ПІВНІЧНИЙ СХІД
+STR_Q_EAST,СХІД,
+STR_Q_SOUTH_EAST,ПІВДЕННИЙ СХІД,
+STR_Q_SOUTH,ПІВДЕНЬ,
+STR_Q_SOUTH_WEST,ПІВДЕННИЙ ЗАХІД,
+STR_Q_WEST,ЗАХІД,
+STR_Q_NORTH_WEST,ПІВНІЧНИЙ ЗАХІД,
+
+COMMENT,Радіоповідомлення,
+STR_SENT_UNIT_KILLED_1,%1.1-й ЗАГИНУВ!,
+STR_SENT_UNIT_KILLED_2,"ПРОКЛЯТТЯ, %1.1-й УБИТИЙ", 
+STR_SENT_UNIT_KILLED_3,О НІ... %1.1-й УБИТИЙ!,
+STR_SENT_SUPPORT_ASK_HEAL_1,МЕДИКА! ПОЗИЦІЯ %1,
+STR_SENT_SUPPORT_ASK_REPAIR_1,"ПОТРІБЕН РЕМОНТ, ПОЗИЦІЯ %1", 
+STR_SENT_SUPPORT_ASK_REFUEL_1,"ПОТРІБНЕ ПАЛЬНЕ, ПОЗИЦІЯ %1", 
+STR_SENT_SUPPORT_ASK_REARM_1,"ПОТРІБНІ БОЄПРИПАСИ, ПОЗИЦІЯ %1", 
+STR_SENT_SUPPORT_CONFIRM_1,"%1, ПРИКРИВАЮ. ПОЗИЦІЯ %2", 
+STR_SENT_SUPPORT_READY_1,"ПОЗИЦІЯ %2, ПРИКРИВАЮ %1", 
+STR_SENT_SUPPORT_DONE_1,ГОТОВО!,
+STR_SENT_HEALTH_CRITICAL_1,Я ПОРАНЕНИЙ!,
+STR_SENT_DAMMAGE_CRITICAL_1,ЧЕРВОНИЙ КОД!,
+STR_SENT_FUEL_CRITICAL_1,НЕМАЄ ПАЛЬНОГО,
+STR_SENT_FUEL_LOW_1,ПАЛЬНЕ ЗАКІНЧУЄТЬСЯ,
+STR_SENT_AMMO_CRITICAL_1,НЕМАЄ БОЄПРИПАСІВ!,
+STR_SENT_AMMO_LOW_1,МАЛО БОЄПРИПАСІВ,
+STR_SENT_REPORT_POSITION_1,ПОЗИЦІЯ %2,
+STR_SENT_IS_LEADER_1,ПРИЙМАЮ КОМАНДУВАННЯ,
+STR_SENT_IS_LEADER_2,ЦЕ %1-й. ПРИЙМАЮ КОМАНДУВАННЯ. ПОВТОРЮЮ. %1-й - ПРИЙМАЮ КОМАНДУВАННЯ.,
+STR_SENT_COMMAND_COMPLETED_1,ГОТОВИЙ!,
+STR_SENT_COMMAND_COMPLETED_2,ГОТОВИЙ!,
+STR_SENT_FIRE_READY_1,ГОТОВИЙ ДО БОЮ!,
+STR_SENT_FIRE_NEGATIVE_1,НЕ МОЖУ СТРІЛЯТИ!,
+STR_SENT_COMMAND_FAILED_1,ВІДПОВІДЬ НЕГАТИВНА,
+STR_SENT_DESTINATION_UNREACHEABLE_1,НЕ МОЖУ ТУДИ ПРОЙТИ
+STR_SENT_ENEMY_DETECTED_1,"%3, %4 %2, %5"
+STR_SENT_ENEMY_DETECTED_2,"%3, %2, %5"
+STR_SENT_ENEMY_DETECTED_FAR_1,"%3, %4 %2, %5"
+STR_SENT_ENEMY_DETECTED_FAR_2,"%3, %2, %5"
+STR_SENT_ENEMY_DETECTED_SIMPLE_1,"%3, %2, %5"
+STR_SENT_ENEMY_DETECTED_SIMPLE_FAR_1,"%3, %2"
+STR_SENT_OBJECT_DESTROYED_1,Я ЙОГО ЗНЯВ!
+STR_SENT_OBJECT_DESTROYED_2,%2 ЗНИЩЕНО
+STR_SENT_OBJECT_DESTROYED_UNKNOWN_1,Я ЙОГО ЗНЯВ
+STR_SENT_CONTACT_1,КОНТАКТ!
+STR_SENT_UNDER_FIRE_1,ВОГНЕВИЙ КОНТАКТ!
+STR_SENT_CLEAR_1,ЧИСТО!
+STR_SENT_REPEAT_COMMAND_1,ПОВТОРІТЬ
+STR_SENT_WHERE_ARE_YOU_1,ДЕ ВИ?
+STR_SENT_RETURN_TO_FORMATION_1,"%1, НАЗАД У СТРІЙ!"
+STR_SENT_RETURN_TO_FORMATION_2,"%1, НАЗАД У СТРІЙ!",
+STR_SENT_FORM_COLUMN_1,ШИКУВАТИСЯ В КОЛОНУ,
+STR_SENT_FORM_STAGGERED_COLUMN_1,ШИКУВАТИСЯ В ШАХОВУ КОЛОНУ,
+STR_SENT_FORM_WEDGE_1,ШИКУВАТИСЯ КЛИНОМ,
+STR_SENT_FORM_ECHOLON_LEFT_1,ШИКУВАТИСЯ ЛІВИМ УСТУПОМ,
+STR_SENT_FORM_ECHOLON_RIGHT_1,ШИКУВАТИСЯ ПРАВИМ УСТУПОМ,
+STR_SENT_FORM_VEE_1,ШИКУВАТИСЯ ЗВОРОТНИМ КЛИНОМ,
+STR_SENT_FORM_LINE_1,ШИКУВАТИСЯ ЛАНЦЮГОМ,
+STR_SENT_BEHAVIOUR_CARELESS_1,"%1, ВИХОДЬ З БОЮ!",
+STR_SENT_BEHAVIOUR_SAFE_1,"%1, УСЕ СПОКІЙНО!",
+STR_SENT_BEHAVIOUR_AWARE_1,"%1, БУТИ НАПОГОТОВІ"
+STR_SENT_BEHAVIOUR_COMBAT_1,"%1, ЗАГРОЗА!"
+STR_SENT_BEHAVIOUR_STEALTH_1,"%1, В УКРИТТЯ!",
+STR_SENT_OPEN_FIRE_1,"%1.1, ВОГОНЬ ВЕСТИ НА ВЛАСНИЙ РОЗСУД",
+STR_SENT_OPEN_FIRE_2,"%1.1, ВІДКРИТИ ВОГОНЬ",
+STR_SENT_OPEN_FIRE_IN_COMBAT_1,"%1.1, РУШАЙ, РУШАЙ!",
+STR_SENT_HOLD_FIRE_1,"%1.1, НЕ СТРІЛЯТИ!",
+STR_SENT_HOLD_FIRE_IN_COMBAT_1,"%1.1, ПРИПИНИТИ ВОГОНЬ!"
+STR_SENT_HOLD_FIRE_IN_COMBAT_2,"%1.1, НЕ СТРІЛЯТИ!"
+STR_SENT_CEASE_FIRE_INSIDE_GROUP_1,"%1.1, ПРИПИНИТИ ВОГОНЬ!"
+STR_SENT_CEASE_FIRE_1,"%1 %2.1, ПРИПИНИТИ ВОГОНЬ!"
+STR_SENT_LOOSE_FORMATION_1,"%1.1, АТАКУВАТИ НА ВЛАСНИЙ РОЗСУД"
+STR_SENT_KEEP_FORMATION_1,"%1.1, РОЗОСЕРЕДИТИСЯ"
+STR_SENT_UNIT_POS_DOWN_1,"%1.1, ЛЯГАЙ!"
+STR_SENT_UNIT_POS_DOWN_2,"%1.1, НА ЗЕМЛЮ!"
+STR_SENT_UNIT_POS_DOWN_3,"%1.1, ПРИГНИСЬ!"
+STR_SENT_UNIT_POS_UP_1,"%1.1, ВСТАТИ!"
+STR_SENT_UNIT_POS_AUTO_1,"%1.1, НЕ ВИСОВУВАТИСЯ!"
+STR_SENT_FORM_POS_ADVANCE_1,"%1.1, В АТАКУ!"
+STR_SENT_FORM_POS_STAY_BACK_1,"%1.1, НАЗАД!"
+STR_SENT_FORM_POS_FLANK_LEFT_1,"%1.1, НА ЛІВИЙ ФЛАНГ"
+STR_SENT_FORM_POS_FLANK_RIGHT_1,"%1.1, НА ПРАВИЙ ФЛАНГ"
+STR_SENT_REPORT_STATUS_1,"%1.1, ДОПОВІСТИ ПРО СТАН"
+STR_SENT_TEAM_1,"%1.1 - %2,"
+STR_SENT_WATCH_TGT_1,"%1.1, СПОСТЕРІГАТИ! ЦІЛЬ - %2"
+STR_SENT_WATCH_DIR_1,"%1.1, ДИВИТИСЯ НА %2"
+STR_SENT_WATCH_POS_1,"%1.1, ДИВИТИСЯ НА %2"
+STR_SENT_WATCH_AROUND_1,"%1.1, СТЕЖИТИ ЗА ГОРИЗОНТОМ"
+STR_SENT_NO_TARGET_1,"%1.1, НЕМАЄ ЦІЛІ"
+STR_SENT_TARGET_1,"%1, ЦІЛЬ - %2"
+STR_SENT_ENGAGE_1,"%1, АТАКУВАТИ! ЦІЛЬ - %2"
+STR_SENT_FIRE_1,"%1, ВІДКРИТИ ВОГОНЬ! ЦІЛЬ - %2"
+STR_SENT_ENGAGE_NO_TARGET_1,"%1, В АТАКУ!"
+STR_SENT_FIRE_NO_TARGET_1,"%1, ВОГОНЬ!"
+STR_SENT_CMD_MOVE_1,"%1.1, НАПРЯМОК - %2 %3"
+STR_SENT_CMD_MOVE_2,"%1.1, НАПРЯМОК - %2 %3"
+STR_SENT_CMD_MOVE_FAR_1,"%1.1, НАПРЯМОК - %2"
+STR_SENT_CMD_MOVE_FAR_2,"%1.1, НАПРЯМОК - %2"
+STR_SENT_CMD_MOVE_TO_1,"%1.1, НАПРЯМОК - %2 %3"
+STR_SENT_CMD_MOVE_TO_2,"%1.1, НАПРЯМОК - %2 %3"
+STR_SENT_CMD_MOVE_NEAR_1,"%1.1, НАПРЯМОК - %2 %3"
+STR_SENT_CMD_HEAL_1,"%1.1, САНІТАР %2 %3"
+STR_SENT_CMD_HEAL_FAR_1,"%1.1, САНІТАР %2"
+STR_SENT_CMD_HEAL_AT_1,"%1.1, НАПРЯМОК - %2 %3"
+STR_SENT_CMD_REPAIR_1,"%1.1, РЕМОНТ У %2 %3"
+STR_SENT_CMD_REPAIR_FAR_1,"%1.1, ТЕХНІК %2"
+STR_SENT_CMD_REPAIR_AT_1,"%1.1, ТЕХНІК %2 %3"
+STR_SENT_CMD_REFUEL_1,"%1.1, ЗАПРАВНИК %2 %3"
+STR_SENT_CMD_REFUEL_FAR_1,"%1.1, ЗАПРАВНИК %2"
+STR_SENT_CMD_REFUEL_AT_1,"%1.1, ЗАПРАВНИК %2 %3"
+STR_SENT_CMD_REARM_1,"%1.1, БОЄПРИПАСИ %2 %3"
+STR_SENT_CMD_REARM_FAR_1,"%1.1, БОЄПРИПАСИ %2"
+STR_SENT_CMD_REARM_AT_1,"%1.1, БОЄПРИПАСИ %3"
+STR_SENT_CMD_SUPPORT_1,"%1.1, НАДАТИ ПІДТРИМКУ. %2 %3"
+STR_SENT_CMD_SUPPORT_FAR_1,"%1.1, НАДАТИ ПІДТРИМКУ - %2"
+
+STR_SENT_CMD_SUPPORT_AT_1,"%1.1, НАДАТИ ПІДТРИМКУ. %2 %3"
+
+STR_SENT_CMD_TAKE_WEAPON_1,"%1.1, ВЗЯТИ ЗБРОЮ %2 %3"
+STR_SENT_CMD_TAKE_WEAPON_FAR_1,"%1.1, ВЗЯТИ ЗБРОЮ %2"
+STR_SENT_CMD_TAKE_WEAPON_AT_1,"%1.1, ВЗЯТИ ЗБРОЮ %2 %3"
+STR_SENT_CMD_TAKE_MAGAZINE_1,"%1.1, ВЗЯТИ НАБОЇ %2 %3"
+STR_SENT_CMD_TAKE_MAGAZINE_FAR_1,"%1.1, ВЗЯТИ НАБОЇ %2"
+STR_SENT_CMD_TAKE_MAGAZINE_AT_1,"%1.1, ВЗЯТИ НАБОЇ %2 %3"
+STR_SENT_CMD_ACTION_1,"%1.1, %2 - %3 %4"
+STR_SENT_CMD_ACTION_FAR_1,"%1.1, %2 - %3"
+STR_SENT_CMD_ACTION_AT_1,"%1.1, %2 - %3 %4"
+STR_SENT_CMD_FOLLOW_ME_1,"%1.1, НАЗАД У СТРІЙ!"
+STR_SENT_CMD_FOLLOW_ME_2,"%1.1, НАЗАД У СТРІЙ!"
+STR_SENT_CMD_FOLLOW_1,"%1.1, СЛІДУЙ ЗА %2.1-м"
+STR_SENT_CMD_ATTACK_1,"%1.1, АТАКУВАТИ. ЦІЛЬ - %2"
+STR_SENT_CMD_ATTACK_NO_TARGET_1,"%1.1, АТАКУВАТИ"
+STR_SENT_CMD_FIRE_1,"%1.1, ВОГОНЬ! Ціль - %2"
+STR_SENT_CMD_GETIN_1,"%1.1, ЗАЙНЯТИ %2"
+STR_SENT_CMD_GETIN_COMMANDER_1,"%1.1, ЗАЙНЯТИ МІСЦЕ КОМАНДИРА (%2)"
+STR_SENT_CMD_GETIN_DRIVER_1,"%1.1, ЗАЙНЯТИ МІСЦЕ ВОДІЯ (%2)"
+STR_SENT_CMD_GETIN_PILOT_1,"%1.1, ЗАЙНЯТИ МІСЦЕ ПІЛОТА (%2)"
+STR_SENT_CMD_GETIN_GUNNER_1,"%1.1, ЗАЙНЯТИ МІСЦЕ СТРІЛЬЦЯ (%2)"
+STR_SENT_CMD_GETIN_CARGO_1,"%1.1, У КУЗОВ (%2)"
+STR_SENT_CMD_GETOUT_1,%1.1 - ВИХОДИМО!
+STR_SENT_CMD_STOP_1,"%1.1, СТОП"
+STR_SENT_CMD_EXPECT_1,"%1.1, ЧЕКАЙТЕ НА МЕНЕ"
+STR_SENT_CMD_HIDE_1,"%1.1, В УКРИТТЯ"
+STR_SENT_NOTIFY_ATTACK_1,АТАКУЮ!
+STR_SENT_NOTIFY_SUPPORT_1,ПРИКРИВАЮ
+STR_SENT_CONFIRM_PRIVATE_1,ВАС ЗРОЗУМІВ
+STR_SENT_CONFIRM_MOVE_1,ВАС ЗРОЗУМІВ
+STR_SENT_CONFIRM_MOVE_2,ВИХОДЖУ
+STR_SENT_CONFIRM_MOVE_3,ІДУ
+STR_SENT_CONFIRM_ATTACK_1,Я ЗАЙМУСЯ ЦИМ
+STR_SENT_CONFIRM_ATTACK_2,ВАС ЗРОЗУМІВ
+STR_SENT_CONFIRM_ATTACK_3,ІДУ
+STR_SENT_CONFIRM_OTHER_1,ВАС ЗРОЗУМІВ
+STR_SENT_VEHICLE_MOVE_1,НАПРЯМОК %1 %2
+STR_SENT_VEHICLE_MOVE_2,НАПРЯМОК %1 %2
+STR_SENT_VEHICLE_JOIN_1,ТРИМАТИ СТРІЙ!
+STR_SENT_VEHICLE_FIRE_1,ВОГОНЬ! ЦІЛЬ - %1
+STR_SENT_VEHICLE_TARGET_1,ЦІЛЬ - %1
+STR_SENT_VEHICLE_NO_TARGET_1,НЕМАЄ ЦІЛІ
+STR_SENT_VEHICLE_CEASE_FIRE_1,ПРИПИНИТИ ВОГОНЬ!
+STR_SENT_VEHICLE_FORWARD_1,УПЕРЕД
+STR_SENT_VEHICLE_STOP_1,СТОП
+STR_SENT_VEHICLE_BACKWARD_1,РОЗВЕРНУТИСЯ
+STR_SENT_VEHICLE_FASTER_1,ШВИДШЕ
+STR_SENT_VEHICLE_SLOWER_1,ТИХІШЕ
+STR_SENT_VEHICLE_LEFT_1,ЛІВОРУЧ
+STR_SENT_VEHICLE_RIGHT_1,ПРАВОРУЧ
+STR_SENT_VEHICLE_DIRECT_FIRE_1,ВОГОНЬ!
+STR_SENT_VEHICLE_LOAD_1,%1
+STR_SENT_VEHICLE_AZIMUT_1,%1
+STR_SENT_VEHICLE_FIRE_FAILED_1,ВІДПОВІДЬ НЕГАТИВНА
+STR_SENT_VEHICLE_FIRE_FAILED_2,НЕ МОЖУ СТРІЛЯТИ!
+
+COMMENT,Конфігурація
+STR_CFG_GLASSES_NONE,Ні
+STR_CFG_GLASSES_SPECTACLES,Окуляри
+STR_CFG_GLASSES_SUNGLASSES,Темні окуляри
+STR_CFG_FACES_DEFAULT,Стандартне обличчя
+STR_CFG_FACES_CUSTOM,Обличчя на вибір
+STR_CFG_HQ_BASE,БАЗА
+STR_CFG_HQ_HQ,ШТАБ
+STR_CFG_PAPABEAR,ТАТО_ВЕДМІДЬ
+STR_CFG_FIREFLYBASE,БАЗА ФАЄРФЛАЙ
+
+
+STR_CFG_SFX_CA_AK,Фоновий звук - AK74
+STR_CFG_SFX_CA_M16,Фоновий звук - M16
+STR_CFG_SFX_CA_EXPL1,Фоновий звук - вибух 1
+STR_CFG_SFX_HEDGESPARROW,Тинівка лісова
+STR_CFG_SFX_SKYLARK,Жайворонок польовий
+STR_CFG_SFX_FORESTLARK,Жайворонок лісовий
+STR_CFG_SFX_NIGHTINGALE,Соловей
+STR_CFG_SFX_JAY,Сойка
+STR_CFG_SFX_OWL,Сова 2
+STR_CFG_SFX_CROW2,Ворона 2
+STR_CFG_SFX_FROG2,Жаба 2
+STR_CFG_SFX_SEAGULL,Мартин
+STR_CFG_ENVSOUNDS_DEFAULT,За замовчуванням
+STR_CFG_ENVSOUNDS_COMBAT,Звуки бою 1
+STR_CFG_MUSIC_7TH_DECIDE,7th - Decide
+STR_CFG_MUSIC_7TH_IAMGONAFLY,7th - I am Gonna Fly
+STR_CFG_MUSIC_7TH_LIFELESS,7th - Lifeless
+STR_CFG_MUSIC_7TH_OVERDOSE,7th - Overdose
+STR_CFG_MUSIC_TRACK1,Трек 1 - Main Theme
+STR_CFG_MUSIC_TRACK2,Трек 2 - Walk
+STR_CFG_MUSIC_TRACK3,Трек 3 - Slow Blades
+STR_CFG_MUSIC_TRACK4,Трек 4 - The Fallen
+STR_CFG_MUSIC_TRACK5,Трек 5 - Secret
+STR_CFG_MUSIC_TRACK6,Трек 6 - Dark Side
+STR_CFG_MUSIC_TRACK7,Трек 7 - Heroes
+STR_CFG_MUSIC_TRACK8,Трек 8 - Ocean
+STR_CFG_MUSIC_TRACK9,Трек 9 - Decisions,,
+STR_CFG_MUSIC_TRACK10,Трек 10 - March Hell,,
+STR_CFG_MUSIC_TRACK11,Трек 11 - Hunt,,
+STR_CFG_MUSIC_TRACK12,Трек 12 - Casualties Of War,,
+STR_CFG_MUSIC_TRACK13,Трек 13 - Suppression,,
+STR_CFG_MUSIC_TRACK14,Трек 14 - Soviet Theme,,
+STR_CFG_MUSIC_TRACK15,Трек 15 - Armor,,
+STR_CFG_MUSIC_TRACK16,Трек 16 - Amen,,
+STR_CFG_MUSIC_FROST,Органні твори,,
+STR_CFG_SOUNDS_RUS1,Російською - Американські дияволи,,
+STR_CFG_SOUNDS_RUS2,"Російською - Тікайте, усі, тікайте", , 
+STR_CFG_SOUNDS_RUS3,Російською - Пси диявола,,
+STR_CFG_SOUNDS_RUS4,Російською - Прокляття,,
+STR_CFG_SOUNDS_RUS5,Російською - Прокляття,,
+STR_CFG_SOUNDS_RUS6,Російською - Гей ви! Що ви там робите?,,
+STR_CFG_SOUNDS_RUS7,Російською - Здаюся,,
+STR_CFG_SOUNDS_RUS8,Російською - Мамо...
+STR_CFG_SOUNDS_RUS9,Російською - Не стріляйте. Ми без зброї.
+STR_CFG_SOUNDS_RUS10,Російською - Вогонь
+STR_CFG_SOUNDS_RUS11,Російською - Припинити вогонь
+STR_CFG_SOUNDS_RUS12,Російською - Виходьте
+STR_CFG_SOUNDS_RUS13,Російською - Допоможіть
+STR_CFG_SOUNDS_RUS14,Російською - Стій
+STR_CFG_SOUNDS_RUS15,Російською - Тривога
+STR_CFG_SOUNDS_RUS16,Російською - Горілка!
+STR_CFG_SOUNDS_RUS17,Російською - Горілка?
+STR_CFG_SOUNDS_RUS18,Російською - Уперед
+STR_CFG_SOUNDS_RUS19,Російською - Сектор чистий
+STR_CFG_SOUNDS_RUS20,"Російською - Здохни, покидьку"
+STR_CFG_SOUNDS_ENG1,Покидьки 1
+STR_CFG_SOUNDS_ENG2,Покидьки 2
+STR_CFG_SOUNDS_ENG3,Покидьки 3
+STR_CFG_SOUNDS_ENG4,Комуняка 1
+STR_CFG_SOUNDS_ENG5,Комуняка 2
+STR_CFG_SOUNDS_ENG6,Прикрий мене 1
+STR_CFG_SOUNDS_ENG7,Прикрий мене 2
+STR_CFG_SOUNDS_ENG8,Здохни 1
+STR_CFG_SOUNDS_ENG9,Здохни 2
+STR_CFG_SOUNDS_ENG10,Здохни 3
+STR_CFG_SOUNDS_ENG11,Не стріляйте! Ми без зброї
+STR_CFG_SOUNDS_ENG12,"Ворога помічено, відкрити вогонь!"
+STR_CFG_SOUNDS_ENG13,Усім вийти 1
+STR_CFG_SOUNDS_ENG14,Усім вийти 2
+STR_CFG_SOUNDS_ENG15,Уперед
+STR_CFG_SOUNDS_ENG16,Геть звідси 1
+STR_CFG_SOUNDS_ENG17,Геть звідси 2
+STR_CFG_SOUNDS_ENG18,На свої позиції 1
+STR_CFG_SOUNDS_ENG19,На свої позиції 2
+STR_CFG_SOUNDS_ENG20,"Рушай, рушай, рушай 1",
+STR_CFG_SOUNDS_ENG21,"Рушай, рушай, рушай 2",
+STR_CFG_SOUNDS_ENG22,Допоможіть 1,
+STR_CFG_SOUNDS_ENG23,Допоможіть 2,
+STR_CFG_SOUNDS_ENG24,"Гей, що ви там робите? 1", 
+STR_CFG_SOUNDS_ENG25,"Гей, що ви там робите? 2",
+STR_CFG_SOUNDS_ENG26,"Гей, що ви там робите? 3",
+STR_CFG_SOUNDS_ENG27,Задайте їм жару 1,
+STR_CFG_SOUNDS_ENG28,Задайте їм жару 2,
+STR_CFG_SOUNDS_ENG29,Обережно 1,
+STR_CFG_SOUNDS_ENG30,Обережно 2,
+STR_CFG_SOUNDS_ENG31,Обережно 3,
+STR_CFG_SOUNDS_ENG32,"Медика, мене поранено 1",
+STR_CFG_SOUNDS_ENG33,"Медика, мене поранено 2", 
+STR_CFG_SOUNDS_ENG34,"Медика, мене поранено 3", 
+STR_CFG_SOUNDS_ENG35,"Сектор чистий, розслабтеся 1", 
+STR_CFG_SOUNDS_ENG36,"Сектор чистий, розслабтеся 2",
+STR_CFG_SOUNDS_ENG37,"Будьте напоготові, вони всюди навколо нас", 
+STR_CFG_SOUNDS_ENG38,Ми здаємося,
+STR_CFG_SOUNDS_ENG39,Нас атакують. Вогонь у відповідь!,
+STR_CFG_SOUNDS_ENG40,Хто там 1,
+STR_CFG_SOUNDS_ENG41,Хто там 2,
+STR_CFG_SOUNDS_ALARM,Увімкнути тривогу,
+STR_CFG_SOUNDS_EXPLOSION1,Малий вибух,
+STR_CFG_SOUNDS_EXPLOSION2,Великий вибух,
+STR_CFG_SOUNDS_FOUNTAIN,Фонтан,
+STR_CFG_SOUNDS_FIRE,Вогонь,
+STR_CFG_TITLES_SPHERE,Сфера,
+STR_CFG_TITLES_BISLOGO,Bohemia Interactive,
+STR_CFG_TITLES_TVSET,Телевізор,
+STR_CFG_CUTSCENES_REFUEL,Заправлення,
+STR_CFG_CUTSCENES_REARM,Перезарядження,
+STR_CFG_CUTSCENES_REPAIR,Ремонт
+STR_CFG_CUTSCENES_HEALING,Лікування
+STR_CFG_CUTSCENES_TAKEWEAPON,Взято зброю
+STR_CFG_CUTSCENES_TAKEMAGAZINE,Взято боєприпаси
+STR_CFG_CAMEFFECTS_TERMINATE,Різко прибрати
+STR_CFG_CAMEFFECTS_INTERNAL,Пройти наскрізь
+STR_CFG_CAMEFFECTS_ZOOMIN,Наблизити
+STR_CFG_CAMEFFECTS_ZOOMINSLOW,Повільно наблизити
+STR_CFG_CAMEFFECTS_AROUND,Обійти по колу
+STR_CFG_CAMEFFECTS_AROUNDSLOW,Повільно обійти по колу
+STR_CFG_CAMEFFECTS_ZOOMAROUND,Наближення та обертання
+STR_CFG_CAMEFFECTS_AROUNDZOOMSLOW,Обертання та повільне наближення
+STR_CFG_CAMEFFECTS_ZOOMINS,Наближення S
+STR_CFG_CAMEFFECTS_FIXED,Фіксована
+STR_CFG_CAMEFFECTS_FIXEDZOOM,Фіксована (Наближення)
+STR_CFG_CAMEFFECTS_EXTERNAL,Зовнішня
+STR_CFG_MARKERS_FLAG,Завдання
+STR_CFG_MARKERS_FLAG1,Прапор
+STR_CFG_MARKERS_DOT,Точка
+STR_CFG_MARKERS_DESTROY,Знищити
+STR_CFG_MARKERS_START,Старт
+STR_CFG_MARKERS_END,Фініш
+STR_CFG_MARKERS_WARNING,Увага
+STR_CFG_MARKERS_JOIN,Приєднатися
+STR_CFG_MARKERS_PICKUP,Підібрати
+STR_CFG_MARKERS_UNKNOWN,Невідомо
+STR_CFG_MARKERS_MARKER,Позначка
+STR_CFG_MARKERS_ARROW,Стріла
+STR_CFG_MARKERS_EMPTY,Порожньо
+STR_CFG_MARKERCOL_DEFAULT,Звичайний
+STR_CFG_MARKERCOL_BLACK,Чорний
+STR_CFG_MARKERCOL_RED,Червоний
+STR_CFG_MARKERCOL_REDALPHA,Червоний напівпрозорий
+STR_CFG_MARKERCOL_GREEN,Зелений
+STR_CFG_MARKERCOL_GREENALPHA,Зелений напівпрозорий
+STR_CFG_MARKERCOL_BLUE,Синій
+STR_CFG_MARKERCOL_YELLOW,Жовтий
+STR_CFG_MARKERCOL_WHITE,Білий
+STR_CFG_MARKERBR_SOLID,Монотонний
+STR_CFG_MARKERBR_HORIZONTAL,Горизонтальні лінії
+STR_CFG_MARKERBR_VERTICAL,Вертикальні лінії
+STR_CFG_MARKERBR_GRID,Сітка
+STR_CFG_MARKERBR_FDIAGONAL,Похилі лінії
+STR_CFG_MARKERBR_BDIAGONAL,Зворотні похилі лінії
+STR_CFG_MARKERBR_DIAGGRID,Похила сітка
+STR_CFG_MARKERBR_CROSS,Хрести
+STR_CFG_GRPNAMES_ALPHA,АЛЬФА
+STR_CFG_GRPNAMES_BRAVO,БРАВО
+STR_CFG_GRPNAMES_CHARLIE,ЧАРЛІ
+STR_CFG_GRPNAMES_DELTA,ДЕЛЬТА
+STR_CFG_GRPNAMES_ECHO,ЕХО
+STR_CFG_GRPNAMES_FOXTROT,ФОКСТРОТ
+STR_CFG_GRPNAMES_GOLF,ГОЛЬФ
+STR_CFG_GRPNAMES_HOTEL,ХОТЕЛ
+STR_CFG_GRPNAMES_NOVEMBER,НОВЕМБЕР
+STR_CFG_GRPNAMES_KILO,КІЛО
+STR_CFG_GRPNAMES_YANKEE,ЯНКІ
+STR_CFG_GRPNAMES_ZULU,ЗУЛУ
+STR_CFG_GRPNAMES_BUFFALO,БУФФАЛО
+STR_CFG_GRPNAMES_SIX,ШОСТИЙ
+STR_CFG_GRPNAMES_TWO,ДРУГИЙ
+STR_CFG_GRPNAMES_THREE,ТРЕТІЙ
+STR_CFG_GRPNAMES_GUARDIAN,ВАРТОВИЙ
+STR_CFG_GRPNAMES_CONVOY,КОНВОЙ
+
+STR_CFG_GRPCOL_BLACK,ЧОРНИЙ
+STR_CFG_GRPCOL_RED,ЧЕРВОНИЙ
+STR_CFG_GRPCOL_GREEN,ЗЕЛЕНИЙ
+STR_CFG_GRPCOL_BLUE,СИНІЙ
+STR_CFG_GRPCOL_YELLOW,ЖОВТИЙ
+STR_CFG_GRPCOL_ORANGE,ПОМАРАНЧЕВИЙ
+STR_CFG_GRPCOL_PINK,РОЖЕВИЙ
+STR_CFG_GRP_ARMORED,Бронетехніка
+STR_CFG_GRP_INFANTRY,Піхота
+STR_CFG_GRP_M1PLATOON,Взвод Абрамсів
+STR_CFG_GRP_M60PLATOON,Взвод M60A2
+STR_CFG_GRP_T80PLATOON,Взвод Т-80
+STR_CFG_GRP_T72PLATOON,Взвод Т-72
+STR_CFG_GRP_INFANTRY_BASIC,Загін піхоти
+STR_CFG_GRP_INFANTRY_MECHANIZED,Загін мотопіхоти
+
+
+COMMENT,Брифінг
+
+STR_BRIEF_WEAPONS,Зброя:
+STR_BRIEF_ITEMS1,Предмет 1:
+STR_BRIEF_ITEMS2,Предмет 2:
+STR_BRIEF_SPECIAL,Спеціальні:
+STR_BRIEF_PRIMARY_WEAPONS,Основна зброя
+STR_BRIEF_SECONDARY_WEAPONS,Запасна зброя
+STR_BRIEF_SPECIAL_ITEMS,Спецпредмети
+STR_BRIEF_SPECIAL_MAGAZINES,Взяти річ
+STR_BRIEF_POOL_CANCEL,СКАСУВАТИ
+STR_BRIEF_POOL_NONE,ЗАЛИШИТИ
+STR_BRIEF_GROUP,Загін
+STR_BRIEF_GROUP_LEADER,", командир загону"
+STR_BRIEF_COMMANDER,  Командир: ,
+STR_BRIEF_DRIVER,  Водій: ,
+STR_BRIEF_GUNNER,  Стрілець: ,
+STR_BRIEF_CARGO,  У кузові: ,
+STR_BRIEF_DURATION_LONG,"Дія: %d год, %d хв.", 
+STR_BRIEF_DURATION_SHORT,Дія: %d хв.,
+STR_BRIEF_SCORE,Рахунок: %.0f,
+STR_BRIEF_OBJECTIVES,Завдання,
+STR_BRIEF_STATISTICS,Статистика,
+STR_BRIEF_YOURKILLS,Ви знищили:,
+STR_BRIEF_YOURKILLS_FRIENDLY,Ви знищили (своїх):,
+STR_BRIEF_YOURKILLS_CIVIL,Ви знищили (цивільних):,
+STR_BRIEF_CASUALTIES,Втрати:,
+STR_BRIEF_FORMAT_GENERIC_TIMES,%dx %s,
+STR_BRIEF_FORMAT_YOU_TIMES,%dx ви (%s),
+STR_BRIEF_FORMAT_YOU_ONCE,Ви (%s),
+STR_BRIEF_FORMAT_BY_TIMES,  - %dx - %s
+STR_BRIEF_FORMAT_BY_ONCE,  - %s
+STR_BRIEF_STAT_OPEN,Статистика
+STR_BRIEF_STAT_CLOSE,Закрити
+
+COMMENT, Титри
+STR_CREDITS01,Керівник проєкту
+STR_CREDITS02,Програмування
+STR_CREDITS03,Художники
+STR_CREDITS04,Дизайн
+STR_CREDITS05,Обробка ландшафтів
+STR_CREDITS06,Обробка motion-capture
+STR_CREDITS07,Утиліти
+STR_CREDITS08,Музика
+STR_CREDITS09,Додаткова музика
+STR_CREDITS10,Обробка звуку
+STR_CREDITS11,Подяки,,,,
+
+
+STR_CREDITSN01,Marek Spanel,,,,
+STR_CREDITSN02,Ondrej Spanel\n Jiri Martinek,,,,
+STR_CREDITSN03,Jan Hovora\nPetr Pechar\nKamila Clarova\nPetr Visek\nKarel Matejka,,,,
+STR_CREDITSN04,Viktor Bocan\nVojtech Novak\nAdam Bilek\nRobert Stipek\nTomas Pulkrabek\nJan Kraml,,,,
+STR_CREDITSN05,Stepan Kment\nMelanie Novotna,Stepan Kment\nMelanie Novotna,,,
+STR_CREDITSN06,Bohumil Trnka,,,,
+STR_CREDITSN07,Ondrej Novak\nLubos Pacal,,,,
+STR_CREDITSN08,Ondrej Matejka,,,,
+STR_CREDITSN09,Lifeless \n\nOverdose\nI'm Gonna Fly\nDecide,,,,
+STR_CREDITSN09a,(Присвячується сержанту Тому Беніа),,,,
+STR_CREDITSN09b,"Вірші й музика Lagettie / Reid \n\n\n(David Lagettie, Michael Reid,\n Luke Aldridge, Amy Dewhurst,\n Nathan Taylor)"
+STR_CREDITSN09c,Seventh,,,,
+
+STR_CREDITSN10,Robert Stevenson\nOndrej Matejka\nBeaufort Clifton Addison 3,
+STR_CREDITSN11,AndOne\nJames McKenzie-Smith\nJens Buescher\nKrzysztof Janicki\nMarc Racine\nRadan Doubrava\nSlavomir Pavlicek\nFernando Santamaria\nVladan Marek,
+
+STR_CREDITS12,Гру видано,
+STR_CREDITS12a,Виробництво гри,
+STR_CREDITS13,Продюсер,
+STR_CREDITS14,Дизайн/скрипти,
+STR_CREDITS15,Тестування,
+STR_CREDITS16,Маркетинг/PR,
+STR_CREDITS17,Обробка звуку,
+STR_CREDITS18,Актори,
+STR_CREDITS19,Локалізація,
+STR_CREDITS20,Тестування,
+STR_CREDITS21,Юридична підтримка,
+STR_CREDITS22,Окрема подяка,
+STR_CREDITS23,"c 2001-2002 Bohemia Interactive Studio, Codemasters Software Company Limited та компанія БУКА. Усі права захищено."
+STR_CREDITS24,"Присвячено тим, хто загинув, \nщоб ми могли жити.",
+
+STR_CREDITSN13,Richard I Blenkinsop,
+STR_CREDITSN14,Brian Coller\nHal Sandbach\nJames Brown\nJason Truman\nJonathan Davies\nJonathan Smith\nLaura Peterson\nSimon Smith,
+STR_CREDITSN15,Andrew Crabtree\nAnthony Cooper\nGary Cody\nGary Masters\nGhulam Khan\nJonathan Tainsh\nNeil Corbett\nPatrick Butler\nPaul Turland\nPeter Riley\nRichard Tysoe\nSam Chimes\nSimon Humphreys,
+STR_CREDITSN16,Adam Hance \nAlyson Fielding\nAndrea Matthews\nBruce Everiss\nChristopher Hines\nDavid Alcock\nDavid Solari\nEd Denson\nEmma Nichols\nHenry Cook\nJennifer Stubbs\nLiz Darling\nNick Pili\nNick McAuliffe\nNicky Veal\nSimon Reid,
+STR_CREDITSN17,Daniel Gardner\nLewis Griffin\nTim Bartlett,
+STR_CREDITSN18,Dan Russell\nGregg Brown\nJonah Lotan\nJulia Zagonek\nTed Maynard\nTom Clarke Hill\nVince Marzello\nYuri Stepanov,
+STR_CREDITSN19,Linda Fletcher,
+STR_CREDITSN20,Antonia Rodriguez\nRaphael Riolon\nSaverio Campione\nPeter Fransemeier\nEmma Garcia,Antonia Rodriguez\nRaphael Riolon\nSaverio Campione\nPeter Fransemeier\nEmma Garcia
+STR_CREDITSN21,Dean Trotman\nGary Rowe\nNav Sunner,
+STR_CREDITSN22,Alex Darby\nPeter Cardwell\nJoanne Chappell\nJohn Roberts\nJustin Forrest\nMat Thomas\nPete O'Donnell\nRich Eddy\n(Rocket Media),
+
+COMMENT, Титри російської локалізації,
+
+STR_CREDITS25,Ліцензування та переклад,
+
+STR_CREDITS26,Ліцензування
+STR_CREDITSN26,Володимир Міняєв
+STR_CREDITS27,Координатор проєкту
+STR_CREDITSN27,Катерина Функ
+STR_CREDITS28,Продюсер
+STR_CREDITSN28,Юрій Бушин
+STR_CREDITS29,Технічний експерт
+STR_CREDITSN29,Роман Потапкін
+STR_CREDITS30,Продюсер випуску
+STR_CREDITSN30,Олександр Пак
+STR_CREDITS31,Переклад
+STR_CREDITSN31,Володимир Горячев \nЮрій Бушин\nДмитро Сабаров \nМаксим Романов
+
+STR_CREDITS32,Художник-дизайнер
+STR_CREDITSN32,Санан Ушанов \n Дмитро Криворучко \n Вадим Ортіков
+STR_CREDITS33,Коректура й редагування,
+STR_CREDITSN33,Володимир Горячев \nОлександр Сєдов \nАндрій Ламтюгов,
+STR_CREDITS43,Бета-тестувальники,
+STR_CREDITSN43,Олександр Кучкін \nМикола Чернов \nДмитро Ануфрієв \nПавло Шапошников \nМаксим Соломатін \nТимур Єгоров \nОлег Швець \nОлексій Чеботарьов \nОлексій Ляпін \nКостянтин Рогов,
+
+COMMENT,Цитати,
+STR_QUOTE_1,"Війни починаються в умах людей.",
+STR_AUTHOR_1,"З преамбули Статуту ЮНЕСКО",
+STR_QUOTE_2,"Одна смерть - трагедія, мільйон смертей - статистика.",
+STR_AUTHOR_2,"Йосип Сталін",
+STR_QUOTE_3,"Найшвидший спосіб закінчити війну - програти її.",
+STR_AUTHOR_3,"Джордж Орвелл",
+STR_QUOTE_4,"Спостерігаючи бій збоку, кожен уявляє себе стратегом.",
+STR_AUTHOR_4,"Козьма Прутков",
+STR_QUOTE_5,"Війна закінчена лише тоді, коли поховано останнього солдата.",
+STR_AUTHOR_5,"Олександр Суворов",
+STR_QUOTE_6,"Війна - спосіб розв'язування зубами політичного вузла, який не піддається язику.",
+STR_AUTHOR_6,"Амброз Бірс",
+STR_QUOTE_7,"У війні немає переможців - лише переможені.",
+STR_AUTHOR_7,"Артур Невілл Чемберлен",
+STR_QUOTE_8,"Або війни вийдуть із моди, або люди.",
+STR_AUTHOR_8,"Бакмінстер Фуллер",
+STR_QUOTE_9,"Пролог ХХ століття - пороховий завод. Епілог - барак Червоного Хреста.",
+STR_AUTHOR_9,"Василь Осипович Ключевський",
+STR_QUOTE_10,"Перед битвою кожен план добрий, після битви кожен план поганий.",
+STR_AUTHOR_10,"Владислав Гжещик",
+STR_QUOTE_11,"Я не знаю жодного народу, який збагатився б унаслідок перемоги.",
+STR_AUTHOR_11,"Вольтер",
+STR_QUOTE_12,"Війну починають не військові. Війну починають політики.",
+STR_AUTHOR_12,"Генерал Вільям Вестморленд",
+STR_QUOTE_13,"Старі оголошують війну, а помирати йдуть молоді.",
+STR_AUTHOR_13,"Герберт Гувер",
+STR_QUOTE_14,"Найжахливіше, якщо не зважати на програну битву, - це виграна битва.",
+STR_AUTHOR_14,"Герцог Веллінгтон",
+STR_QUOTE_15,"Виграти війну так само неможливо, як неможливо виграти землетрус.",
+STR_AUTHOR_15,"Джаннетт Ранкін",
+STR_QUOTE_16,"Або людство покінчить із війною, або війна покінчить із людством.",
+STR_AUTHOR_16,"Джон Кеннеді",
+STR_QUOTE_17,"Першою жертвою війни стає правда.",
+STR_AUTHOR_17,"Джонсон Гайрам",
+STR_QUOTE_18,"Холодна війна: нелегке співіснування замість легкого неіснування.",
+STR_AUTHOR_18,"Джудіт Біч",
+STR_QUOTE_19,"Війна - надто важлива справа, щоб довіряти її військовим.",
+STR_AUTHOR_19,"Жорж Клемансо",
+STR_QUOTE_20,"Мураха: 'Не я воюю. Воює мурашник.'",
+STR_AUTHOR_20,"Карел Чапек",
+STR_QUOTE_21,"Як керують світом і розпалюють війни? Дипломати брешуть журналістам і вірять власній брехні, читаючи її в газетах.",
+STR_AUTHOR_21,"Карл Краус",
+STR_QUOTE_22,"Якби результат війни можна було передбачити, припинилися б усі війни.",
+STR_AUTHOR_22,"Кароль Бунш",
+STR_QUOTE_23,"У літню пору, в затінку акації приємно мріяти про дислокацію.",
+STR_AUTHOR_23,"Козьма Прутков",
+STR_QUOTE_24,"Подаючи сигнали в ріг, будь завжди справедливим, але суворим.",
+STR_AUTHOR_24,"Козьма Прутков",
+STR_QUOTE_25,"Для тих, хто воював, війна ніколи не закінчується.",
+STR_AUTHOR_25,"Курціо Малапарте",
+STR_QUOTE_26,"Щоб вести війну, потрібні три речі: гроші, гроші та ще раз гроші.",
+STR_AUTHOR_26,"Людовик XII",
+STR_QUOTE_27,"Війни подібні до судової тяганини, де судові витрати перевищують спірну суму.",
+STR_AUTHOR_27,"Люк де Клап'є Вовенарг",
+STR_QUOTE_28,"Насправді війна нікому не потрібна, але багатьом потрібна ненависть.",
+STR_AUTHOR_28,"Макс Фріш",
+STR_AUTHOR_29,"Нікколо Макіавеллі",
+STR_QUOTE_29,"Війни починають, коли хочуть, але закінчують - коли можуть.",
+STR_QUOTE_30,"Хто хоче жити в мирі, той повинен готуватися до війни.",
+STR_AUTHOR_30,"Нікколо Макіавеллі",
+STR_QUOTE_31,"У війні немає другого призу для переможених.",
+STR_AUTHOR_31,"Омар Бредлі",
+STR_QUOTE_32,"Нам кажуть, що війна - це вбивство. Ні: це самогубство.",
+STR_AUTHOR_32,"Рамсей Макдональд",
+STR_QUOTE_33,"Заради жодної іншої справи чоловіки не об'єднуються так швидко, як заради вбивства інших чоловіків.",
+STR_AUTHOR_33,"Сьюзен Гласпелл",
+STR_QUOTE_34,"Війна не може бути справедливою, бо воювати справедливо не можна, навіть якщо воюєш за справедливість.",
+STR_AUTHOR_34,"Тадеуш Котарбінський",
+STR_QUOTE_35,"Багато хто йде на війну лише тому, що не хоче бути героєм.",
+STR_AUTHOR_35,"Том Стоппард",
+STR_QUOTE_36,"У воєнний час правда така дорогоцінна, що її повинні охороняти варти брехні.",
+STR_AUTHOR_36,"Вінстон Черчилль",
+STR_QUOTE_37,"Ветеранів Третьої світової не буде.",
+STR_AUTHOR_37,"Волтер Мондейл",
+STR_QUOTE_38,"Якби наші солдати розуміли, через що ми воюємо, не можна було б вести жодної війни.",
+STR_AUTHOR_38,"Фрідріх Великий",
+STR_QUOTE_39,"Війна стала розкішшю, яку можуть собі дозволити лише малі нації.",
+STR_AUTHOR_39,"Ганна Арендт",
+STR_QUOTE_40,"Чи багато потрібно для збереження пам'яті про людину? Година праці мармурника.",
+STR_AUTHOR_40,"Альфонс Карр",
+STR_QUOTE_41,"Смерть перетворює життя на долю.",
+STR_AUTHOR_41,"Андре Моруа",
+STR_QUOTE_42,"Померти сьогодні - страшно, а колись - нічого.",
+STR_AUTHOR_42,"Володимир Іванович Даль",
+STR_QUOTE_LAST,"На війні, як на війні",
+STR_AUTHOR_LAST,"Французька приказка",
+
+
+STRN_S01, 01: Викрасти машину,
+STRN_S02, 02: Засідка,
+STRN_S03, 03: Підривник
+STRN_S04, 04: Наліт
+STRN_S05, 05: Важкий метал
+STRN_S06, 06: Зачищення
+STRN_S07, 07: Примарний убивця
+STRN_S08, 08: Самотній вовк
+STRN_S09, 09: Снайпери
+STRN_S10, 10: Командир
+
+STRN_M01, Смертельний бій (1-8 D)
+STRN_M02, Битва за прапор (1-8 D)
+STRN_M03, Захопити прапор (2-8 T)
+STRN_M04, Утримати місто (2-8 T)
+STRN_M05, Врятувати полонених (2-5 C)
+STRN_M06, Цар міста (2-8 T)
+STRN_M07, Цар гори (2-8 T)
+
+
+
+
+
+COMMENT,*** Додано після перекладу ***, TODO: Перекласти
+
+STR_DIFF_3RD_PERSON_VIEW,Вид від 3-ї особи,
+STR_DISP_INT_TITLE_MP,Триває гра,
+STR_DN_FORTRESS_2,Фортеця 2,
+STR_MSG_PLAYERNAME_INVALID,Неправильне ім'я гравця!,
+STR_DN_M2_MGE,Кулемет M2,
+
+STR_DN_BLACKOP,ДИВЕРСАНТ,
+STR_DN_BLACKOPDAY,ДИВЕРСАНТ,
+STR_DN_SPECNAS,СПЕЦПРИЗНАЧЕНЕЦЬ,
+STR_DN_ENGINEER, ІНЖЕНЕР,
+
+STR_BRIEFING,"%s, %s %d"
+
+STR_DISP_REVERT_QUESTION,Ви намагаєтеся переграти окрему місію вашої кампанії. Відомості про подальше проходження можуть бути втрачені.,
+STRM_ADD_CLEAN2,Ви командир групи цих професіоналів...,
+
+STR_MAINTITLES_01,Фірма 1С,
+STR_MAINTITLES_02,\nпредставляє,
+STR_MAINTITLES_03,гру,
+STR_MAINTITLES_04,\nвиробництва,
+STR_MAINTITLES_05,\n \n \nBohemia Interactive,
+STR_MAINTITLES_06,ОПЕРАЦІЯ FLASHPOINT\nХолодна війна,
+
+STR_COPY,Кодек Vorbis Sound Compression \nПрава (c) 2001 Xiphophorus,
+
+STR_ACTION_SALUTE,Віддати честь
+STR_WEAPON,Зброя
+STR_MAGAZINE,магазин
+STR_USE_WEAPON,Використати зброю
+STR_ACTION_SCUDLAUNCH,Запустити СКАД
+STR_ACTION_SCUDSTART,Підготувати СКАД
+
+
+STRN_S11, 11: Зачищення II
+
+COMMENT,*** Клавіатура
+STR_DIK_ESCAPE,Esc
+STR_DIK_1,1
+STR_DIK_2,2
+STR_DIK_3,3
+STR_DIK_4,4
+STR_DIK_5,5
+STR_DIK_6,6
+STR_DIK_7,7
+STR_DIK_8,8
+STR_DIK_9,9
+STR_DIK_0,0
+STR_DIK_MINUS,-
+STR_DIK_EQUALS,=
+STR_DIK_BACK,Back Space
+STR_DIK_TAB,Tab
+STR_DIK_Q,Q
+STR_DIK_W,W
+STR_DIK_E,E
+STR_DIK_R,R
+STR_DIK_T,T
+STR_DIK_Y,Y
+STR_DIK_U,U
+STR_DIK_I,I
+STR_DIK_O,O
+STR_DIK_P,P
+STR_DIK_LBRACKET,[
+STR_DIK_RBRACKET,]
+STR_DIK_RETURN,Enter
+STR_DIK_LCONTROL,Лівий Ctrl
+STR_DIK_A,A
+STR_DIK_S,S
+STR_DIK_D,D
+STR_DIK_F,F
+STR_DIK_G,G
+STR_DIK_H,H
+STR_DIK_J,J
+STR_DIK_K,K
+STR_DIK_L,L
+STR_DIK_SEMICOLON,;
+STR_DIK_APOSTROPHE,'
+STR_DIK_GRAVE,~
+STR_DIK_LSHIFT,Лівий Shift
+STR_DIK_BACKSLASH,\\
+STR_DIK_Z,Z
+STR_DIK_X,X
+STR_DIK_C,C
+STR_DIK_V,V
+STR_DIK_B,B
+STR_DIK_N,N
+STR_DIK_M,M
+STR_DIK_COMMA,","
+STR_DIK_PERIOD,.
+STR_DIK_SLASH,/
+STR_DIK_RSHIFT,Правий Shift
+STR_DIK_MULTIPLY,* [NUM]
+STR_DIK_LMENU,Лівий Alt
+STR_DIK_SPACE,ПРОБІЛ
+STR_DIK_CAPITAL,Caps Lock
+STR_DIK_F1,F1
+STR_DIK_F2,F2
+STR_DIK_F3,F3
+STR_DIK_F4,F4
+STR_DIK_F5,F5
+STR_DIK_F6,F6
+STR_DIK_F7,F7
+STR_DIK_F8,F8
+STR_DIK_F9,F9
+STR_DIK_F10,F10
+STR_DIK_NUMLOCK,Num Lock
+STR_DIK_SCROLL,Scroll Lock
+STR_DIK_NUMPAD7,7 [NUM]
+STR_DIK_NUMPAD8,8 [NUM]
+STR_DIK_NUMPAD9,9 [NUM]
+STR_DIK_SUBTRACT,- [NUM]
+STR_DIK_NUMPAD4,4 [NUM]
+STR_DIK_NUMPAD5,5 [NUM]
+STR_DIK_NUMPAD6,6 [NUM]
+STR_DIK_ADD,+ [NUM]
+STR_DIK_NUMPAD1,1 [NUM]
+STR_DIK_NUMPAD2,2 [NUM]
+STR_DIK_NUMPAD3,3 [NUM]
+STR_DIK_NUMPAD0,0 [NUM]
+STR_DIK_DECIMAL,. [NUM]
+STR_DIK_OEM_102,OEM 102
+STR_DIK_F11,F11
+STR_DIK_F12,F12,,,,,
+STR_DIK_F13,F13,,,,,
+STR_DIK_F14,F14,,,,,
+STR_DIK_F15,F15,,,,,
+STR_DIK_KANA,Kana,,,,,
+STR_DIK_ABNT_C1,ABNT_C1, ABNT_C1,ABNT_C1,ABNT_C1,ABNT_C1,ABNT_C1
+STR_DIK_CONVERT,Конвертація,,,,,
+STR_DIK_NOCONVERT,Немає конвертації,,,,,
+STR_DIK_YEN,Yen,,,,,
+STR_DIK_ABNT_C2,ABNT_C2, ABNT_C2,ABNT_C2,ABNT_C2,ABNT_C2,ABNT_C2
+STR_DIK_NUMPADEQUALS,= [NUM],,,,,
+STR_DIK_PREVTRACK,Попередній трек,,,,,
+STR_DIK_AT,&,,,,,
+STR_DIK_COLON,"''"
+STR_DIK_UNDERLINE, _,
+STR_DIK_KANJI,Kanji,
+STR_DIK_STOP,Стоп,
+STR_DIK_AX,Ax,
+STR_DIK_UNLABELED,Недоступний,
+STR_DIK_NEXTTRACK,Наступний трек,
+STR_DIK_NUMPADENTER,Enter [NUM],
+STR_DIK_RCONTROL,Правий Ctrl,
+STR_DIK_MUTE,Тиша,
+STR_DIK_CALCULATOR,Калькулятор,
+STR_DIK_PLAYPAUSE,Відтворити / Пауза,
+STR_DIK_MEDIASTOP,Вимк. медіа,
+STR_DIK_VOLUMEDOWN,Гучність -,
+STR_DIK_VOLUMEUP,Гучність +,
+STR_DIK_WEBHOME,URL,
+STR_DIK_NUMPADCOMMA,". [NUM]",,,,,
+STR_DIK_DIVIDE,/ [NUM],,,,,
+STR_DIK_SYSRQ,Системний запит,,,,,
+STR_DIK_RMENU,Правий Alt
+STR_DIK_PAUSE,Пауза
+STR_DIK_HOME,Початок
+STR_DIK_UP,УГОРУ
+STR_DIK_PRIOR,Page Up
+STR_DIK_LEFT,ЛІВОРУЧ
+STR_DIK_RIGHT,ПРАВОРУЧ
+STR_DIK_END,End
+STR_DIK_DOWN,ВНИЗ
+STR_DIK_NEXT,Page Down
+STR_DIK_INSERT,Insert
+STR_DIK_DELETE,Delete
+STR_DIK_LWIN,Ліва Windows
+STR_DIK_RWIN,Права Windows
+STR_DIK_APPS,Меню
+STR_DIK_POWER,Живлення
+STR_DIK_SLEEP,Режим сну
+STR_DIK_WAKE,Увімкнути комп'ютер
+STR_DIK_WEBSEARCH,Пошук у мережі
+STR_DIK_WEBFAVORITES,Обране
+STR_DIK_WEBREFRESH,Оновити
+STR_DIK_WEBSTOP,Стоп
+STR_DIK_WEBFORWARD,Уперед
+STR_DIK_WEBBACK,Назад
+STR_DIK_MYCOMPUTER,Мій комп'ютер
+STR_DIK_MAIL,Пошта
+STR_DIK_MEDIASELECT,Вибрати медіа
+STR_INPUT_DEVICE_MOUSE_0,Осн. клавіша
+STR_INPUT_DEVICE_MOUSE_1,2-га клавіша миші
+STR_INPUT_DEVICE_MOUSE_2,3-тя клавіша миші
+STR_INPUT_DEVICE_MOUSE_3,Клавіша #4
+STR_INPUT_DEVICE_MOUSE_4,Клавіша #5
+STR_INPUT_DEVICE_MOUSE_5,Клавіша #6
+STR_INPUT_DEVICE_MOUSE_6,Клавіша #7
+STR_INPUT_DEVICE_MOUSE_7,Клавіша #8
+STR_INPUT_DEVICE_STICK_0,Кнопка #1
+STR_INPUT_DEVICE_STICK_1,Кнопка #2
+STR_INPUT_DEVICE_STICK_2,Кнопка #3
+STR_INPUT_DEVICE_STICK_3,Кнопка #4
+STR_INPUT_DEVICE_STICK_4,Кнопка #5
+STR_INPUT_DEVICE_STICK_5,Кнопка #6
+STR_INPUT_DEVICE_STICK_6,Кнопка #7
+STR_INPUT_DEVICE_STICK_7,Кнопка #8
+
+
+STR_DN_AMMO_CRATES_WEST2,ЯЩИК З НАБОЯМИ II (НАТО)
+STR_DN_AMMO_CRATES_EAST2,ЯЩИК З НАБОЯМИ II (СРСР)
+STR_DN_AMMO_CRATES_RES2,ЯЩИК З НАБОЯМИ II (Опір)
+
+COMMENT,***** Додано в патчі 1.01 *****,
+COMMENT,Доповнення,
+STR_MSG_ADDON_MISSING,"Не можу завантажити місію, відсутні доповнення: "
+STR_MSG_ADDON_VERSION,Доповнення %s потребує версії %s цієї програми.,
+
+COMMENT,Захист MP Fade,
+STR_FADE_REMMEMBER,Увага!,
+STR_FADE_AWAY,Диски оригінальної версії захищено від копіювання!,
+STR_FADE_CAUTION,Цю копію захищено.,
+
+COMMENT,Повідомлення сервера мережевої гри,
+STR_MP_CONNECT,До гри приєднався гравець %s,
+STR_MP_DISCONNECT,Гравець %s покинув гру,
+STR_MSG_LAUNCH_GAME,Не всі гравці готові. Ви впевнені?,
+STR_DISP_MP_KICKOFF,Виключити,
+
+COMMENT,Нові типи машин
+STR_DN_MOTORCYCLE,МОТОЦИКЛ
+STR_DN_BICYCLE,МОТОЦИКЛ
+
+COMMENT,Нові елементи керування
+STR_USRACT_WALK,Місце призначення
+
+COMMENT,***** Додано в патчі 1.11 *****
+COMMENT,Діалоги інтерфейсу
+STR_DISP_IP_PORT,Порт:
+STR_SESSION_NAME_INIT,Створення...
+STR_DEDICATED_SERVER,Виділений сервер
+
+COMMENT,Змінено (додано параметр)
+STR_MULTI_TITLE_LAN,Гра LAN (порт %d)
+STR_MULTI_TITLE_REMOTE,Мережева гра на %s:%d
+
+COMMENT,Налаштування джойстика
+STR_INPUT_DEVICE_STICK_AXIS_X,Вісь X
+STR_INPUT_DEVICE_STICK_AXIS_Y,Вісь Y
+STR_INPUT_DEVICE_STICK_AXIS_Z,Вісь Z
+STR_INPUT_DEVICE_STICK_ROT_X,Вісь X-обертання
+STR_INPUT_DEVICE_STICK_ROT_Y,Вісь Y-обертання
+STR_INPUT_DEVICE_STICK_ROT_Z,Вісь Z-обертання
+STR_INPUT_DEVICE_STICK_SLIDER_1,Боєць 1
+STR_INPUT_DEVICE_STICK_SLIDER_2,Боєць 2
+STR_INPUT_DEVICE_MOUSE_AXIS_X,Миша вісь X
+STR_INPUT_DEVICE_MOUSE_AXIS_Y,Миша вісь Y
+STR_INPUT_DEVICE_MOUSE_AXIS_Z,Коліщатко миші
+
+STR_INPUT_DEVICE_POV_N,POV 0 град.
+STR_INPUT_DEVICE_POV_NE,POV 45 град.
+STR_INPUT_DEVICE_POV_E,POV 90 град.
+STR_INPUT_DEVICE_POV_SE,POV 125 град.
+STR_INPUT_DEVICE_POV_S,POV 180 град.
+STR_INPUT_DEVICE_POV_SW,POV 225 град.
+STR_INPUT_DEVICE_POV_W,POV 270 град.
+STR_INPUT_DEVICE_POV_NW,POV 315 град.
+
+STR_USRACT_TURN,Поворот
+STR_USRACT_ACCELERATE,Керувати (пов.)/Уперед (маш.)
+STR_USRACT_THRUST,Тангаж (пов.)
+STR_USRACT_RUDDER,Крен (пов.)
+STR_USRACT_LOCK_OR_ZOOM,Дивитися або наближати
+
+STR_MP_VALIDERROR,%s використовує змінені налаштування
+STR_MP_VALIDERROR_1,%s використовує змінений EXE
+STR_MP_VALIDERROR_2,%s використовує змінені файли даних
+
+STR_MP_LOGGED,Підключено як майстра гри.
+STR_DISP_MP_BAN,Бан
+
+
+COMMENT, ---------------- додано для майстра мережевих місій --------------------
+
+STR_MPW_NEW_EDIT,<< Редактор >>
+STR_MPW_NEW_WIZ,<< Майстер >>
+
+STR_DISP_MPW_TITLE,Майстер місій
+STR_DISP_MPW_TEMPLATE,Шаблон:
+STR_DISP_MPW_DESCRIPTION,Опис:
+STR_DISP_MPW_NAME,Назва:
+STR_MSG_MPW_NONAME,Спочатку вкажіть назву місії!
+
+STR_DISP_MPW_FINISH, Завершити
+
+STR_DISP_PORT_TITLE,Порт
+STR_DISP_MPROLE_SIDES,Сторони
+
+COMMENT,***** Додано в патчі 1.21 *****
+STR_MSG_MISSION_VERSION,Для цієї місії потрібна версія %s цієї програми.
+STR_MSG_NO_WORLD,Світ %s не знайдено.
+
+STR_SESSION_CREATE,Створення сесії
+STR_SESSION_EDIT,Редагування
+STR_SESSION_WAIT,Очікування
+STR_SESSION_SETUP,Налаштування
+STR_SESSION_DEBRIEFING,Підсумок
+STR_SESSION_BRIEFING,Брифінг
+STR_SESSION_PLAY,Триває гра,,,
+
+STR_SESSION_VERSION,Версія: %.2f ,,,
+STR_SESSION_REQUIRED,Потрібна: %.2f ,,,
+
+STR_DISP_CLIENT_TEXT_EDIT,Редагування місії,,,
+
+STR_SERVER_MONITOR,"Завантаження сервера: FPS %., зайнято пам'яті: %. МБ, вихідні: %. кб/с, вхідні: %. кб/с, очікування %d + %d гарантовано"
+
+STR_CLIENT_WAIT_TITLE,Триває гра (%s). Зачекайте трохи.,,,
+
+STR_MPROLE_ENABLE_ALL,Дозволити все,,,
+STR_MPROLE_DISABLE_ALL,Заборонити все,,,
+
+COMMENT,***** Змінено в патчі 1.23 *****,,,
+STR_MPROLE_POOL_WEST,Резерв:,,,
+STR_MPROLE_POOL_EAST,Резерв:
+STR_MPROLE_POOL_RESIST,Резерв:
+STR_MPROLE_POOL_CIVIL,Резерв:
+
+COMMENT,***** Додано в патчі 1.24 *****
+STR_MSG_MP_SESSION_FULL,У грі вже максимальна кількість гравців.
+STR_DISP_MP_PL_TIME,Час:
+STR_DIFF_TRACERS,Трасування гвинтівкової кулі
+STR_MP_CONNECTING,Гравець %s приєднується до гри
+
+STR_DISP_MP_PING,Пінг:
+STR_DISP_MP_BANDWIDTH,Пропускна здатність:
+STR_DISP_MP_DESYNC,Розсинхронізація:
+STR_MP_SERVER,Сервер
+STR_MP_MASTER,Адмін
+
+STR_DISP_OPT_BLOOD,Кров:
+
+COMMENT,***** Додано в патчі 1.30 *****
+STR_DISP_OPT_MULTITEXTURING,Мультитекстурування:
+STR_DISP_OPT_WBUFFER,W-буфер:
+
+COMMENT,***** Додано після 1.30 *****
+STR_ACTION_PUTBOMB,Встановити %s (залишилося %d)
+
+STR_ULTRA_AI,Супер ШІ
+
+STR_KILLED_BY_FRIENDLY,%s (%s %d) був убитий %s (своїми)
+STR_KILLED_FRIENDLY,%s (%s %d) був убитий (своїми)
+
+STR_TIME_LEFT,Залишилося %d хв.
+
+
+
+COMMENT, =======================   Resistance   =================================,,,,,,
+
+STR_USRACT_AIM_UP,Приціл угору 
+STR_USRACT_AIM_DOWN,Приціл униз
+STR_USRACT_AIM_LEFT,Приціл ліворуч
+STR_USRACT_AIM_RIGHT,Приціл праворуч
+
+STR_SINGLE_OPEN,Відкрити
+STR_NUM_MAGAZINES,%s (%d шт.)
+
+STR_ACTION_PUT_WEAPON,Покласти %s у %s
+STR_ACTION_DROP_WEAPON,Кинути %s
+STR_ACTION_PUT_MAGAZINE,Покласти %s у %s 
+STR_ACTION_DROP_MAGAZINE,Кинути %s
+
+STR_CFG_CUTSCENES_DROPWEAPON,Кидаємо зброю
+STR_CFG_CUTSCENES_DROPMAGAZINE,Кидаємо боєприпаси
+
+STR_MPROLE_START,Старт
+STR_MP_SESSION_LOST,Сесію втрачено
+STR_MP_NO_MESSAGE,Немає повідомлень протягом %.0f секунд
+STR_MP_TRANSFER_FILE,Отримання файлу місії (%d KB / %d KB)
+
+STR_DISP_MPSETUP_SIDE,Сторона:
+STR_DISP_MPSETUP_TITLE,Налаштування
+
+STR_DISP_MULTI_SOCKETS, Виконання: Sockets
+STR_DISP_MULTI_DPLAY, Виконання: DirectPlay
+
+STR_DISP_MPSETUP_ROLES_WEST, Ролі для Заходу:
+STR_DISP_MPSETUP_ROLES_EAST, Ролі для Сходу:
+STR_DISP_MPSETUP_ROLES_GUERRILA, Ролі для Опору:
+STR_DISP_MPSETUP_ROLES_CIVILIAN, Ролі для цивільних:
+
+STR_MPSETUP_GRP_DESC, Група %s %s:
+
+STR_MSG_CHOOSE_ROLE,Виберіть собі роль (вибір ролі в середньому списку).
+STR_MSG_OK_LAUNCH_GAME,Натисніть OK для запуску гри.
+STR_MSG_OK_READY,Натисніть OK після підтвердження готовності.
+STR_MSG_WAIT_FOR_OTHERS,Чекайте на інших.
+STR_MSG_WAIT_CONNECTING,З'єднання... чекаємо на сервер.
+
+STR_UNLOCK_HOST,Відкрити сервер
+STR_LOCK_HOST,Заблокувати сервер
+
+STR_DISP_PORT_BUTTON,Порт %d
+
+STR_TOOLTIP_DISABLE_AI,Заборонити ШІ-гравця
+STR_TOOLTIP_ENABLE_AI,Дозволити ШІ-гравця 
+STR_TOOLTIP_DISABLE_ALL_AI,Заборонити всіх ШІ-гравців 
+STR_TOOLTIP_ENABLE_ALL_AI,Дозволити всіх ШІ-гравців
+
+STR_SERVER_MONITOR,"вхід: %.0f Kbps, очікування %d + %d гарантовано",
+
+STR_DISP_OPT_TERRAIN,Деталізація ландшафту:
+
+STR_ARCMAP_SHOW_IDS,Показувати ID
+STR_ARCMAP_HIDE_IDS,Приховувати ID
+STR_ARCMAP_SHOW_TEXTURES,Показувати текстури
+STR_ARCMAP_HIDE_TEXTURES,Приховувати текстури
+
+STR_CAMPAIGN_DATE,Дата запису: %s
+STR_CAMPAIGN_DATE_FORMAT,%c
+STR_CAMPAIGN_SCORE,Рахунок: %.0f (Усього %.0f)
+STR_CAMPAIGN_DURATION,Тривалість: %s (Усього %s)
+STR_DURATION_LONG, %d хв.
+STR_DURATION_SHORT, %d хв.
+STR_CAMPAIGN_CASUALTIES,Втрати: %.0f (Усього %.0f)
+STR_DISP_CAMPAIGN_ENEMY,Ворог
+STR_DISP_CAMPAIGN_FRIENDLY,Свої
+STR_DISP_CAMPAIGN_CIVILIAN,Цив.
+
+STR_TERRAIN_3_125,Дуже вис.
+STR_TERRAIN_6_25,Висок.
+STR_TERRAIN_12_5,Норма
+STR_TERRAIN_25,Низьк.
+STR_TERRAIN_50,Дуже низьк.
+
+STR_ACTION_HANDGUNON, Дістати пістолет
+STR_ACTION_HANDGUNOFF, Сховати пістолет
+
+STR_DN_BUS_STOP, Автобусна зупинка
+
+STR_USRACT_HANDGUN, Перемкнути зброю/зброю в руках
+
+STR_DISP_DISCONNECT,Вийти
+
+STR_TOOLTIP_INFORMATION,Інформація
+STR_TOOLTIP_FILL_ALL_SLOTS,Заповнити всі комірки
+
+STR_MP_KICKED,Гравця %s виключено
+STR_MP_BANNED,Гравця %s заблоковано
+STR_MP_TIMEOUT,Втрачено зв'язок із гравцем %s
+
+STR_SKILL_NOVICE, Новачок
+STR_SKILL_ROOKIE, Рекрут
+STR_SKILL_RECRUIT, Кадет
+STR_SKILL_VETERAN, Ветеран
+STR_SKILL_EXPERT, Експерт
+
+
+COMMENT,----------Datadisk single missions------------,,,,,,----------Datadisk single missions------------
+
+STRN_SD01,R01: Бойовий клич
+STRN_SD02,R02: Лазер
+STRN_SD03,R03: Під пагорбом
+STRN_SD04,R04: Щуряча нора
+STRN_SD05,R05: Танковий взвод
+
+
+COMMENT, Додано пізніше,,,,,, Додано пізніше
+STR_SESSIONS_SOURCE,Адреса: %s
+STR_SESSIONS_INTERNET,Інтернет
+STR_MULTI_TITLE_INTERNET,Мережеві ігри в інтернеті
+STR_DISP_MULTI_PING,Пінг
+STR_DISP_MULTI_REFRESH,Оновити
+STR_DISP_MULTI_FILTER,Фільтр
+STR_DISP_FILTER_TITLE,Налаштування фільтра
+STR_DISP_FILTER_SERVER,Сервер:
+
+STR_DISP_FILTER_MISSION,Місія:
+
+STR_DISP_FILTER_MAXPING,Макс. пінг:
+STR_DISP_FILTER_MINPLAYERS,Мін. гравців:
+STR_DISP_FILTER_MAXPLAYERS,Макс. гравців:
+STR_FILTER_FULL,Заповнені сервери: %s
+STR_FILTER_PASSWORDED,Сервери з паролем: %s
+STR_DISP_SHOW,Показати
+STR_DISP_HIDE,Приховати
+STR_ACTION_DEACTIVATE_MINE,Знешкодити міну
+STR_ACTION_TAKE_MINE,Взяти міну
+STR_TOOLTIP_DROP,Кинути
+STR_MP_LOGGED_OUT,Вийшов
+
+STR_CAMPAIGN_KILLS,Убивств
+STR_MENU_BACKSPACE,Назад
+STR_TIME_ACC_FORMAT,Час x %.3f
+
+STR_CFG_GRPNAMES_FOX,Лисиця
+
+COMMENT, Додано після виходу Resistance
+STR_MP_CONNECTION_LOOSING,Гравець %s втрачає з'єднання
+
+STR_BRIEF_SPECIAL_HANDGUN, Пістолет
+STR_BRIEF_SPECIAL_HANDGUN_MAGAZINES, Пістолет (магазин)
